@@ -9,7 +9,7 @@ st.set_page_config(
 st.title("AI Forecast 1,000 — Monte Carlo Prediction Platform")
 st.markdown(
     """
-    مرحبًا بك في منصة المحاكاة المعتمدة على **1,000 مسار Monte Carlo** عبر **NumPy**.
+    مرحبًا بك في منصة المحاكاة المعتمدة على مسارات **Monte Carlo** عبر **NumPy**.
 
     ### الصفحات المتاحة:
     1. **1 Import Seasons:** رفع ملفات `CSV` للمواسم تحت اسم الدوري والضغط على **إدخال**.
