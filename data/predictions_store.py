@@ -39,20 +39,20 @@ def _load_from_github(cfg: dict) -> list[dict] | None:
         "Authorization": f"Bearer {cfg['token']}",
         "Accept": "application/vnd.github+json",
     }
-    resp = requests.get(url, headers=headers, params={"ref": cfg["branch"]}, timeout=10)
-    if resp.status_code == 404:
-        return []
-    if resp.status_code != 200:
-        return None
-    content_b64 = resp.json().get("content", "")
-    if not content_b64:
-        return []
-    decoded = base64.b64decode(content_b64).decode("utf-8")
     try:
+        resp = requests.get(url, headers=headers, params={"ref": cfg["branch"]}, timeout=5)
+        if resp.status_code == 404:
+            return []
+        if resp.status_code != 200:
+            return None
+        content_b64 = resp.json().get("content", "")
+        if not content_b64:
+            return []
+        decoded = base64.b64decode(content_b64).decode("utf-8")
         data = json.loads(decoded)
         return data if isinstance(data, list) else []
-    except json.JSONDecodeError:
-        return []
+    except Exception:
+        return None
 
 
 def _save_to_github(cfg: dict, records: list[dict]) -> bool:
@@ -61,33 +61,36 @@ def _save_to_github(cfg: dict, records: list[dict]) -> bool:
         "Authorization": f"Bearer {cfg['token']}",
         "Accept": "application/vnd.github+json",
     }
-    sha = None
-    get_resp = requests.get(url, headers=headers, params={"ref": cfg["branch"]}, timeout=10)
-    if get_resp.status_code == 200:
-        sha = get_resp.json().get("sha")
+    try:
+        sha = None
+        get_resp = requests.get(url, headers=headers, params={"ref": cfg["branch"]}, timeout=5)
+        if get_resp.status_code == 200:
+            sha = get_resp.json().get("sha")
 
-    raw_json = json.dumps(records, ensure_ascii=False, indent=2).encode("utf-8")
-    payload = {
-        "message": f"Update predictions log ({datetime.now().strftime('%Y-%m-%d %H:%M')})",
-        "content": base64.b64encode(raw_json).decode("ascii"),
-        "branch": cfg["branch"],
-    }
-    if sha:
-        payload["sha"] = sha
+        raw_json = json.dumps(records, ensure_ascii=False, indent=2).encode("utf-8")
+        payload = {
+            "message": f"Update predictions log ({datetime.now().strftime('%Y-%m-%d %H:%M')})",
+            "content": base64.b64encode(raw_json).decode("ascii"),
+            "branch": cfg["branch"],
+        }
+        if sha:
+            payload["sha"] = sha
 
-    put_resp = requests.put(url, headers=headers, json=payload, timeout=10)
-    return put_resp.status_code in (200, 201)
+        put_resp = requests.put(url, headers=headers, json=payload, timeout=5)
+        return put_resp.status_code in (200, 201)
+    except Exception:
+        return False
 
 
 def _load_local() -> list[dict]:
     if not os.path.exists(LOG_PATH):
         return []
-    with open(LOG_PATH, "r", encoding="utf-8") as f:
-        try:
+    try:
+        with open(LOG_PATH, "r", encoding="utf-8") as f:
             data = json.load(f)
             return data if isinstance(data, list) else []
-        except json.JSONDecodeError:
-            return []
+    except Exception:
+        return []
 
 
 def _save_local(records: list[dict]) -> None:
@@ -101,7 +104,6 @@ def _load_all() -> list[dict]:
     if cfg:
         gh_records = _load_from_github(cfg)
         if gh_records is not None:
-            _save_local(gh_records)
             return gh_records
     return _load_local()
 
@@ -231,3 +233,74 @@ def get_predictions_by_status(status: str | None = None) -> list[dict]:
     if status:
         return [r for r in records if r.get("status") == status]
     return records
+
+
+def extract_pending_market_candidates(records: list[dict] | None = None) -> list[dict]:
+    pending = get_predictions_by_status("Pending") if records is None else [
+        r for r in records if r.get("status") == "Pending"
+    ]
+    candidates = []
+    for item in pending:
+        m = item.get("markets", {})
+        match_label = f"{item['home_team']} vs {item['away_team']}"
+        base_info = {
+            "pred_id": item["id"],
+            "match": match_label,
+            "league": item.get("league", "Unknown"),
+            "created_at": item.get("created_at", ""),
+        }
+
+        m_1x2 = m.get("1X2 (Match Result)", {})
+        if m_1x2:
+            pct_map = {
+                "1 (Home)": float(m_1x2.get("home_pct", 0.0)),
+                "X (Draw)": float(m_1x2.get("draw_pct", 0.0)),
+                "2 (Away)": float(m_1x2.get("away_pct", 0.0)),
+            }
+            best_pick = m_1x2.get("pick") or max(pct_map, key=pct_map.get)
+            best_prob = float(pct_map.get(best_pick, max(pct_map.values())))
+            candidates.append({
+                **base_info,
+                "market": "1X2 (Match Result)",
+                "pick": best_pick,
+                "prob_pct": round(best_prob, 1),
+            })
+
+        m_btts = m.get("BTTS (Both Teams To Score)", {})
+        if m_btts:
+            yes_p = float(m_btts.get("yes_pct", 0.0))
+            no_p = float(m_btts.get("no_pct", 0.0))
+            pick = m_btts.get("pick") or ("Yes" if yes_p >= no_p else "No")
+            prob = yes_p if pick == "Yes" else no_p
+            candidates.append({
+                **base_info,
+                "market": "BTTS (Both Teams To Score)",
+                "pick": pick,
+                "prob_pct": round(prob, 1),
+            })
+
+        for line in ["1.5", "2.5", "3.5"]:
+            m_name = f"Over/Under {line}"
+            m_ou = m.get(m_name, {})
+            if m_ou:
+                ov_p = float(m_ou.get("over_pct", 0.0))
+                un_p = float(m_ou.get("under_pct", 0.0))
+                pick = m_ou.get("pick") or ("Over" if ov_p >= un_p else "Under")
+                prob = ov_p if pick == "Over" else un_p
+                candidates.append({
+                    **base_info,
+                    "market": m_name,
+                    "pick": pick,
+                    "prob_pct": round(prob, 1),
+                })
+
+        m_ex = m.get("Exact Score (Most Likely)", {})
+        if m_ex:
+            candidates.append({
+                **base_info,
+                "market": "Exact Score (Most Likely)",
+                "pick": str(m_ex.get("pick", "")),
+                "prob_pct": round(float(m_ex.get("pct", 0.0)), 1),
+            })
+
+    return candidates
