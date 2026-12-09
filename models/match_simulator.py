@@ -25,7 +25,6 @@ def _compute_last5_factors(
     if not scored or not conceded:
         return 1.0, 1.0
 
-    # الأحدث على الشمال (اليسار) -> أوزان تنازلية من اليسار لليمين
     weights_template = np.array([0.35, 0.25, 0.18, 0.12, 0.10], dtype=float)
 
     s_recent = np.array(scored[:5], dtype=float)
