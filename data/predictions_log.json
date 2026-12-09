@@ -1,5 +1,53 @@
 [
   {
+    "id": "144011cc",
+    "created_at": "2026-12-09 23:49",
+    "status": "Pending",
+    "league": "UEFA_Europa_League",
+    "home_team": "AZ Alkmaar",
+    "away_team": "Sturm Graz",
+    "actual_home_goals": null,
+    "actual_away_goals": null,
+    "markets": {
+      "1X2 (Match Result)": {
+        "pick": "1 (Home)",
+        "home_pct": 83.9,
+        "draw_pct": 9.8,
+        "away_pct": 6.2,
+        "won": null
+      },
+      "BTTS (Both Teams To Score)": {
+        "pick": "Yes",
+        "yes_pct": 55.7,
+        "no_pct": 44.3,
+        "won": null
+      },
+      "Over/Under 1.5": {
+        "pick": "Over",
+        "over_pct": 92.3,
+        "under_pct": 7.7,
+        "won": null
+      },
+      "Over/Under 2.5": {
+        "pick": "Over",
+        "over_pct": 78.8,
+        "under_pct": 21.2,
+        "won": null
+      },
+      "Over/Under 3.5": {
+        "pick": "Over",
+        "over_pct": 58.8,
+        "under_pct": 41.2,
+        "won": null
+      },
+      "Exact Score (Most Likely)": {
+        "pick": "3-0",
+        "pct": 9.7,
+        "won": null
+      }
+    }
+  },
+  {
     "id": "53018b8a",
     "created_at": "2026-12-09 23:34",
     "status": "Pending",
