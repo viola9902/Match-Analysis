@@ -50,48 +50,48 @@
   {
     "id": "c1923151",
     "created_at": "2026-12-09 22:40",
-    "status": "Pending",
+    "status": "Finished",
     "league": "UEFA_Champions_League",
     "home_team": "PSV",
     "away_team": "Atleti",
-    "actual_home_goals": null,
-    "actual_away_goals": null,
+    "actual_home_goals": 1,
+    "actual_away_goals": 1,
     "markets": {
       "1X2 (Match Result)": {
         "pick": "2 (Away)",
         "home_pct": 18.1,
         "draw_pct": 24.5,
         "away_pct": 57.3,
-        "won": null
+        "won": false
       },
       "BTTS (Both Teams To Score)": {
         "pick": "No",
         "yes_pct": 45.9,
         "no_pct": 54.1,
-        "won": null
+        "won": false
       },
       "Over/Under 1.5": {
         "pick": "Over",
         "over_pct": 71.6,
         "under_pct": 28.4,
-        "won": null
+        "won": true
       },
       "Over/Under 2.5": {
         "pick": "Under",
         "over_pct": 46.2,
         "under_pct": 53.8,
-        "won": null
+        "won": true
       },
       "Over/Under 3.5": {
         "pick": "Under",
         "over_pct": 25.2,
         "under_pct": 74.8,
-        "won": null
+        "won": true
       },
       "Exact Score (Most Likely)": {
         "pick": "0-1",
         "pct": 13.7,
-        "won": null
+        "won": false
       }
     }
   },
