@@ -1,5 +1,53 @@
 [
   {
+    "id": "d5bc0df3",
+    "created_at": "2026-12-09 23:51",
+    "status": "Pending",
+    "league": "UEFA_Europa_League",
+    "home_team": "Marseille",
+    "away_team": "Celta",
+    "actual_home_goals": null,
+    "actual_away_goals": null,
+    "markets": {
+      "1X2 (Match Result)": {
+        "pick": "2 (Away)",
+        "home_pct": 31.7,
+        "draw_pct": 33.0,
+        "away_pct": 35.3,
+        "won": null
+      },
+      "BTTS (Both Teams To Score)": {
+        "pick": "No",
+        "yes_pct": 32.1,
+        "no_pct": 67.9,
+        "won": null
+      },
+      "Over/Under 1.5": {
+        "pick": "Over",
+        "over_pct": 50.2,
+        "under_pct": 49.8,
+        "won": null
+      },
+      "Over/Under 2.5": {
+        "pick": "Under",
+        "over_pct": 24.6,
+        "under_pct": 75.4,
+        "won": null
+      },
+      "Over/Under 3.5": {
+        "pick": "Under",
+        "over_pct": 9.3,
+        "under_pct": 90.7,
+        "won": null
+      },
+      "Exact Score (Most Likely)": {
+        "pick": "0-0",
+        "pct": 18.0,
+        "won": null
+      }
+    }
+  },
+  {
     "id": "56e26042",
     "created_at": "2026-12-09 23:50",
     "status": "Pending",
