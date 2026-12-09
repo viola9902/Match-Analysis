@@ -2,48 +2,48 @@
   {
     "id": "18d00cfc",
     "created_at": "2026-12-09 22:41",
-    "status": "Pending",
+    "status": "Finished",
     "league": "UEFA_Champions_League",
     "home_team": "Stuttgart",
     "away_team": "Lille",
-    "actual_home_goals": null,
-    "actual_away_goals": null,
+    "actual_home_goals": 0,
+    "actual_away_goals": 1,
     "markets": {
       "1X2 (Match Result)": {
         "pick": "1 (Home)",
         "home_pct": 38.1,
         "draw_pct": 26.2,
         "away_pct": 35.7,
-        "won": null
+        "won": false
       },
       "BTTS (Both Teams To Score)": {
         "pick": "Yes",
         "yes_pct": 51.7,
         "no_pct": 48.3,
-        "won": null
+        "won": false
       },
       "Over/Under 1.5": {
         "pick": "Over",
         "over_pct": 72.2,
         "under_pct": 27.8,
-        "won": null
+        "won": false
       },
       "Over/Under 2.5": {
         "pick": "Under",
         "over_pct": 47.2,
         "under_pct": 52.8,
-        "won": null
+        "won": true
       },
       "Over/Under 3.5": {
         "pick": "Under",
         "over_pct": 24.9,
         "under_pct": 75.1,
-        "won": null
+        "won": true
       },
       "Exact Score (Most Likely)": {
         "pick": "1-1",
         "pct": 12.7,
-        "won": null
+        "won": false
       }
     }
   },
