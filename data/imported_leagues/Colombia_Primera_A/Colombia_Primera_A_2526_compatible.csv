@@ -1,0 +1,453 @@
+Match Number,Round Number,Date,Location,Home Team,Away Team,Result
+1,,24/01/2025 00:00,,Boyacá Chicó,Bucaramanga,1 - 0
+2,,25/01/2025 00:00,,América Cali,Llaneros,4 - 3
+3,,25/01/2025 00:00,,Atlético Nacional,Once Caldas,4 - 0
+4,,26/01/2025 00:00,,Santa,Pereira,2 - 1
+5,,26/01/2025 00:00,,Junior,Deportivo Cali,0 - 0
+6,,26/01/2025 00:00,,Alianza Petrolera,Ind. Medellín,1 - 1
+7,,27/01/2025 00:00,,Águilas Doradas,Equidad,1 - 1
+8,,27/01/2025 00:00,,Deportes Tolima,Deportivo Pasto,2 - 0
+9,,28/01/2025 00:00,,Fortaleza,Envigado,0 - 0
+10,,31/01/2025 00:00,,Santa,Deportes Tolima,0 - 0
+11,,01/02/2025 00:00,,Once Caldas,Fortaleza,2 - 1
+12,,01/02/2025 00:00,,Deportivo Pasto,Millonarios,0 - 1
+13,,01/02/2025 00:00,,Junior,Águilas Doradas,2 - 2
+14,,02/02/2025 00:00,,Equidad,Atlético Nacional,0 - 1
+15,,02/02/2025 00:00,,Deportivo Cali,Envigado,1 - 0
+16,,02/02/2025 00:00,,Ind. Medellín,Boyacá Chicó,3 - 0
+17,,02/02/2025 00:00,,Bucaramanga,América Cali,0 - 4
+18,,03/02/2025 00:00,,Pereira,Alianza Petrolera,0 - 0
+19,,03/02/2025 00:00,,Llaneros,U. Magdalena,2 - 0
+20,,07/02/2025 00:00,,Águilas Doradas,Santa,0 - 0
+21,,07/02/2025 00:00,,Deportes Tolima,Alianza Petrolera,3 - 1
+22,,08/02/2025 00:00,,Boyacá Chicó,Llaneros,2 - 2
+23,,08/02/2025 00:00,,América Cali,Deportivo Pasto,1 - 1
+24,,08/02/2025 00:00,,U. Magdalena,Junior,0 - 0
+25,,08/02/2025 00:00,,Millonarios,Equidad,2 - 1
+26,,09/02/2025 00:00,,Envigado,Ind. Medellín,0 - 1
+27,,09/02/2025 00:00,,Once Caldas,Bucaramanga,2 - 1
+28,,09/02/2025 00:00,,Fortaleza,Deportivo Cali,1 - 0
+29,,09/02/2025 00:00,,Atlético Nacional,Pereira,3 - 0
+30,,11/02/2025 00:00,,Llaneros,Millonarios,2 - 2
+31,,12/02/2025 00:00,,Deportivo Pasto,Boyacá Chicó,3 - 0
+32,,12/02/2025 00:00,,Ind. Medellín,U. Magdalena,1 - 1
+33,,12/02/2025 00:00,,Santa,Atlético Nacional,2 - 2
+34,,13/02/2025 00:00,,Equidad,Envigado,2 - 3
+35,,13/02/2025 00:00,,Junior,Once Caldas,2 - 0
+36,,13/02/2025 00:00,,Pereira,Deportes Tolima,0 - 0
+37,,14/02/2025 00:00,,Deportivo Cali,Bucaramanga,0 - 0
+38,,15/02/2025 00:00,,América Cali,Santa,2 - 0
+39,,15/02/2025 00:00,,Millonarios,Ind. Medellín,0 - 1
+40,,16/02/2025 00:00,,U. Magdalena,Equidad,0 - 0
+41,,17/02/2025 00:00,,Envigado,Deportivo Pasto,0 - 1
+42,,17/02/2025 00:00,,Fortaleza,Águilas Doradas,2 - 1
+43,,18/02/2025 00:00,,Bucaramanga,Alianza Petrolera,0 - 0
+44,,18/02/2025 00:00,,Llaneros,Deportivo Cali,0 - 1
+45,,18/02/2025 00:00,,Boyacá Chicó,Junior,0 - 2
+46,,19/02/2025 00:00,,Once Caldas,Pereira,3 - 1
+47,,20/02/2025 00:00,,U. Magdalena,Millonarios,1 - 3
+48,,21/02/2025 00:00,,Equidad,Boyacá Chicó,0 - 1
+49,,22/02/2025 00:00,,Águilas Doradas,Once Caldas,0 - 1
+50,,22/02/2025 00:00,,Pereira,Fortaleza,2 - 0
+51,,23/02/2025 00:00,,Alianza Petrolera,Atlético Nacional,3 - 2
+52,,23/02/2025 00:00,,Deportivo Cali,Millonarios,3 - 1
+53,,23/02/2025 00:00,,Deportes Tolima,América Cali,0 - 0
+54,,24/02/2025 00:00,,Junior,Envigado,1 - 2
+55,,25/02/2025 00:00,,Deportivo Pasto,U. Magdalena,2 - 1
+56,,27/02/2025 00:00,,Ind. Medellín,Llaneros,3 - 0
+57,,28/02/2025 00:00,,Envigado,Santa,1 - 7
+58,,28/02/2025 00:00,,Boyacá Chicó,Águilas Doradas,1 - 1
+59,,01/03/2025 00:00,,Bucaramanga,Junior,1 - 1
+60,,01/03/2025 00:00,,América Cali,Pereira,2 - 0
+61,,02/03/2025 00:00,,Once Caldas,Alianza Petrolera,1 - 2
+62,,02/03/2025 00:00,,Millonarios,Deportes Tolima,2 - 0
+63,,03/03/2025 00:00,,U. Magdalena,Deportivo Cali,2 - 2
+64,,03/03/2025 00:00,,Ind. Medellín,Deportivo Pasto,1 - 0
+65,,04/03/2025 00:00,,Llaneros,Equidad,1 - 0
+66,,04/03/2025 00:00,,Fortaleza,Atlético Nacional,1 - 5
+67,,07/03/2025 00:00,,Águilas Doradas,Bucaramanga,0 - 1
+68,,08/03/2025 00:00,,Pereira,Envigado,2 - 0
+69,,08/03/2025 00:00,,Alianza Petrolera,U. Magdalena,1 - 0
+70,,08/03/2025 00:00,,Deportivo Pasto,Llaneros,1 - 0
+71,,08/03/2025 00:00,,Equidad,Ind. Medellín,0 - 0
+72,,09/03/2025 00:00,,Santa,Fortaleza,2 - 0
+73,,09/03/2025 00:00,,Junior,Millonarios,2 - 1
+74,,09/03/2025 00:00,,Atlético Nacional,América Cali,1 - 0
+75,,10/03/2025 00:00,,Deportivo Cali,Boyacá Chicó,0 - 0
+76,,10/03/2025 00:00,,Deportes Tolima,Once Caldas,2 - 0
+77,,14/03/2025 00:00,,Bucaramanga,Pereira,0 - 1
+78,,14/03/2025 00:00,,Deportivo Pasto,Equidad,2 - 1
+79,,15/03/2025 00:00,,Envigado,Atlético Nacional,0 - 0
+80,,15/03/2025 00:00,,Fortaleza,Deportes Tolima,1 - 1
+81,,15/03/2025 00:00,,América Cali,Alianza Petrolera,3 - 0
+82,,15/03/2025 00:00,,Once Caldas,Santa,0 - 1
+83,,16/03/2025 00:00,,Millonarios,Águilas Doradas,1 - 0
+84,,16/03/2025 00:00,,U. Magdalena,Boyacá Chicó,1 - 1
+85,,16/03/2025 00:00,,Ind. Medellín,Deportivo Cali,0 - 0
+86,,16/03/2025 00:00,,Llaneros,Junior,0 - 1
+87,,19/03/2025 00:00,,Santa,Bucaramanga,1 - 1
+88,,19/03/2025 00:00,,Atlético Nacional,Deportes Tolima,4 - 3
+89,,22/03/2025 00:00,,Boyacá Chicó,Deportivo Pasto,0 - 0
+90,,22/03/2025 00:00,,Equidad,Fortaleza,1 - 1
+91,,22/03/2025 00:00,,Pereira,Once Caldas,1 - 1
+92,,22/03/2025 00:00,,Santa,Millonarios,3 - 2
+93,,23/03/2025 00:00,,Alianza Petrolera,Bucaramanga,1 - 2
+94,,23/03/2025 00:00,,Atlético Nacional,Ind. Medellín,1 - 1
+95,,23/03/2025 00:00,,Águilas Doradas,Envigado,1 - 0
+96,,24/03/2025 00:00,,Deportes Tolima,Llaneros,1 - 0
+97,,24/03/2025 00:00,,Deportivo Cali,América Cali,1 - 1
+98,,26/03/2025 00:00,,Alianza Petrolera,Fortaleza,0 - 0
+99,,26/03/2025 00:00,,Junior,U. Magdalena,2 - 1
+100,,26/03/2025 00:00,,Millonarios,Santa,2 - 0
+101,,27/03/2025 00:00,,Once Caldas,Llaneros,1 - 0
+102,,27/03/2025 00:00,,América Cali,Boyacá Chicó,3 - 0
+103,,28/03/2025 00:00,,Bucaramanga,Atlético Nacional,2 - 0
+104,,29/03/2025 00:00,,Deportivo Pasto,Deportivo Cali,1 - 1
+105,,29/03/2025 00:00,,Ind. Medellín,Águilas Doradas,0 - 0
+106,,30/03/2025 00:00,,Millonarios,Alianza Petrolera,2 - 0
+107,,30/03/2025 00:00,,U. Magdalena,Santa,0 - 1
+108,,30/03/2025 00:00,,América Cali,Fortaleza,1 - 0
+109,,31/03/2025 00:00,,Equidad,Junior,0 - 1
+110,,01/04/2025 00:00,,Llaneros,Pereira,2 - 1
+111,,01/04/2025 00:00,,Boyacá Chicó,Deportes Tolima,1 - 4
+112,,04/04/2025 00:00,,Alianza Petrolera,Envigado,1 - 2
+113,,04/04/2025 00:00,,Santa,Deportivo Pasto,1 - 1
+114,,05/04/2025 00:00,,Atlético Nacional,U. Magdalena,1 - 0
+115,,05/04/2025 00:00,,Deportivo Cali,Equidad,3 - 1
+116,,05/04/2025 00:00,,Once Caldas,América Cali,3 - 0
+117,,05/04/2025 00:00,,Deportes Tolima,Bucaramanga,2 - 1
+118,,06/04/2025 00:00,,Pereira,Boyacá Chicó,1 - 1
+119,,06/04/2025 00:00,,Fortaleza,Millonarios,0 - 2
+120,,06/04/2025 00:00,,Junior,Ind. Medellín,1 - 0
+121,,06/04/2025 00:00,,Águilas Doradas,Llaneros,1 - 2
+122,,10/04/2025 00:00,,Equidad,Santa,2 - 1
+123,,11/04/2025 00:00,,Llaneros,Alianza Petrolera,0 - 1
+124,,11/04/2025 00:00,,Deportivo Cali,Águilas Doradas,0 - 0
+125,,12/04/2025 00:00,,Envigado,América Cali,1 - 1
+126,,12/04/2025 00:00,,U. Magdalena,Pereira,2 - 2
+127,,12/04/2025 00:00,,Deportivo Pasto,Junior,3 - 3
+128,,12/04/2025 00:00,,Boyacá Chicó,Once Caldas,0 - 0
+129,,13/04/2025 00:00,,Millonarios,Atlético Nacional,0 - 0
+130,,13/04/2025 00:00,,Bucaramanga,Fortaleza,4 - 0
+131,,14/04/2025 00:00,,Santa,Ind. Medellín,1 - 2
+132,,15/04/2025 00:00,,Alianza Petrolera,Deportivo Pasto,1 - 0
+133,,15/04/2025 00:00,,Pereira,Deportivo Cali,2 - 0
+134,,15/04/2025 00:00,,Deportes Tolima,Junior,0 - 0
+135,,16/04/2025 00:00,,Águilas Doradas,U. Magdalena,1 - 1
+136,,16/04/2025 00:00,,Once Caldas,Equidad,3 - 0
+137,,16/04/2025 00:00,,Atlético Nacional,Boyacá Chicó,4 - 1
+138,,16/04/2025 00:00,,América Cali,Millonarios,0 - 0
+139,,17/04/2025 00:00,,Bucaramanga,Envigado,1 - 0
+140,,17/04/2025 00:00,,Fortaleza,Llaneros,1 - 0
+141,,19/04/2025 00:00,,Equidad,América Cali,2 - 0
+142,,19/04/2025 00:00,,Junior,Alianza Petrolera,2 - 0
+143,,19/04/2025 00:00,,Ind. Medellín,Once Caldas,2 - 0
+144,,20/04/2025 00:00,,Envigado,Deportes Tolima,3 - 1
+145,,20/04/2025 00:00,,U. Magdalena,Bucaramanga,1 - 1
+146,,20/04/2025 00:00,,Deportivo Cali,Atlético Nacional,1 - 0
+147,,21/04/2025 00:00,,Boyacá Chicó,Fortaleza,0 - 2
+148,,21/04/2025 00:00,,Deportivo Pasto,Águilas Doradas,1 - 0
+149,,26/04/2025 00:00,,Envigado,U. Magdalena,2 - 1
+150,,26/04/2025 00:00,,Alianza Petrolera,Águilas Doradas,0 - 0
+151,,26/04/2025 00:00,,Deportes Tolima,Equidad,2 - 1
+152,,26/04/2025 00:00,,Pereira,Junior,1 - 0
+153,,27/04/2025 00:00,,Santa,Boyacá Chicó,0 - 0
+154,,27/04/2025 00:00,,Fortaleza,Ind. Medellín,0 - 0
+155,,27/04/2025 00:00,,América Cali,Deportivo Cali,2 - 0
+156,,27/04/2025 00:00,,Bucaramanga,Millonarios,0 - 2
+157,,29/04/2025 00:00,,Atlético Nacional,Deportivo Pasto,3 - 0
+158,,30/04/2025 00:00,,Águilas Doradas,América Cali,0 - 1
+159,,30/04/2025 00:00,,Llaneros,Santa,0 - 1
+160,,01/05/2025 00:00,,Envigado,Once Caldas,1 - 2
+161,,02/05/2025 00:00,,Equidad,Alianza Petrolera,0 - 2
+162,,03/05/2025 00:00,,Llaneros,Bucaramanga,2 - 1
+163,,03/05/2025 00:00,,Deportivo Cali,Deportes Tolima,1 - 1
+164,,03/05/2025 00:00,,Junior,América Cali,0 - 0
+165,,04/05/2025 00:00,,Deportivo Pasto,Fortaleza,1 - 0
+166,,04/05/2025 00:00,,Ind. Medellín,Atlético Nacional,1 - 1
+167,,04/05/2025 00:00,,U. Magdalena,Once Caldas,0 - 3
+168,,04/05/2025 00:00,,Águilas Doradas,Pereira,3 - 3
+169,,05/05/2025 00:00,,Boyacá Chicó,Envigado,1 - 0
+170,,08/05/2025 00:00,,Millonarios,Pereira,0 - 0
+171,,09/05/2025 00:00,,Deportes Tolima,U. Magdalena,3 - 1
+172,,09/05/2025 00:00,,Bucaramanga,Ind. Medellín,2 - 0
+173,,10/05/2025 00:00,,Envigado,Águilas Doradas,0 - 2
+174,,10/05/2025 00:00,,Fortaleza,Equidad,4 - 0
+175,,10/05/2025 00:00,,Santa,Junior,2 - 1
+176,,11/05/2025 00:00,,Alianza Petrolera,Deportivo Cali,2 - 0
+177,,11/05/2025 00:00,,Atlético Nacional,Llaneros,2 - 1
+178,,11/05/2025 00:00,,Once Caldas,Millonarios,2 - 2
+179,,13/05/2025 00:00,,Pereira,Deportivo Pasto,1 - 0
+180,,15/05/2025 00:00,,Ind. Medellín,Deportes Tolima,0 - 1
+181,,16/05/2025 00:00,,Junior,Fortaleza,2 - 1
+182,,16/05/2025 00:00,,Millonarios,Envigado,1 - 0
+183,,17/05/2025 00:00,,Equidad,Bucaramanga,1 - 4
+184,,17/05/2025 00:00,,Deportivo Cali,Santa,0 - 2
+185,,17/05/2025 00:00,,Boyacá Chicó,Alianza Petrolera,2 - 1
+186,,18/05/2025 00:00,,Águilas Doradas,Atlético Nacional,2 - 1
+187,,18/05/2025 00:00,,Deportivo Pasto,Once Caldas,2 - 1
+188,,18/05/2025 00:00,,U. Magdalena,América Cali,0 - 2
+189,,19/05/2025 00:00,,Llaneros,Deportes Tolima,1 - 3
+190,,19/05/2025 00:00,,Ind. Medellín,Pereira,2 - 0
+191,,23/05/2025 00:00,,Pereira,Equidad,3 - 0
+192,,24/05/2025 00:00,,Envigado,Llaneros,1 - 2
+193,,24/05/2025 00:00,,Fortaleza,U. Magdalena,0 - 1
+194,,25/05/2025 00:00,,Bucaramanga,Deportivo Pasto,2 - 1
+195,,25/05/2025 00:00,,Millonarios,Boyacá Chicó,4 - 2
+196,,25/05/2025 00:00,,América Cali,Ind. Medellín,2 - 0
+197,,25/05/2025 00:00,,Once Caldas,Deportivo Cali,1 - 0
+198,,25/05/2025 00:00,,Atlético Nacional,Junior,2 - 3
+199,,25/05/2025 00:00,,Alianza Petrolera,Santa,6 - 1
+200,,25/05/2025 00:00,,Deportes Tolima,Águilas Doradas,1 - 2
+201,,31/05/2025 00:00,,Junior,Deportes Tolima,1 - 1
+202,,31/05/2025 00:00,,Ind. Medellín,América Cali,1 - 1
+203,,01/06/2025 00:00,,Santa,Millonarios,0 - 1
+204,,01/06/2025 00:00,,Atlético Nacional,Once Caldas,0 - 0
+205,,04/06/2025 00:00,,Deportes Tolima,Ind. Medellín,1 - 3
+206,,04/06/2025 00:00,,América Cali,Junior,2 - 1
+207,,05/06/2025 00:00,,Once Caldas,Santa,1 - 2
+208,,05/06/2025 00:00,,Millonarios,Atlético Nacional,0 - 0
+209,,07/06/2025 00:00,,Deportes Tolima,América Cali,1 - 1
+210,,08/06/2025 00:00,,Atlético Nacional,Santa,1 - 2
+211,,08/06/2025 00:00,,Junior,Ind. Medellín,0 - 1
+212,,08/06/2025 00:00,,Once Caldas,Millonarios,0 - 0
+213,,11/06/2025 00:00,,Ind. Medellín,Junior,1 - 0
+214,,11/06/2025 00:00,,Millonarios,Once Caldas,2 - 2
+215,,12/06/2025 00:00,,América Cali,Deportes Tolima,1 - 3
+216,,12/06/2025 00:00,,Santa,Atlético Nacional,1 - 2
+217,,15/06/2025 00:00,,Ind. Medellín,Deportes Tolima,2 - 1
+218,,15/06/2025 00:00,,Junior,América Cali,0 - 1
+219,,16/06/2025 00:00,,Santa,Once Caldas,1 - 0
+220,,16/06/2025 00:00,,Atlético Nacional,Millonarios,0 - 1
+221,,19/06/2025 00:00,,Deportes Tolima,Junior,2 - 0
+222,,19/06/2025 00:00,,Once Caldas,Atlético Nacional,1 - 2
+223,,19/06/2025 00:00,,Millonarios,Santa,1 - 2
+224,,19/06/2025 00:00,,América Cali,Ind. Medellín,1 - 1
+225,,24/06/2025 00:00,,Santa,Ind. Medellín,0 - 0
+226,,29/06/2025 00:00,,Ind. Medellín,Santa,1 - 2
+227,,11/07/2025 00:00,,Llaneros,América Cali,0 - 0
+228,,11/07/2025 00:00,,Once Caldas,Atlético Nacional,1 - 3
+229,,12/07/2025 00:00,,Deportivo Pasto,Deportes Tolima,3 - 2
+230,,12/07/2025 00:00,,Envigado,Fortaleza,0 - 1
+231,,12/07/2025 00:00,,Bucaramanga,Boyacá Chicó,1 - 1
+232,,12/07/2025 00:00,,Deportivo Cali,Junior,0 - 2
+233,,13/07/2025 00:00,,Ind. Medellín,Alianza Petrolera,1 - 1
+234,,13/07/2025 00:00,,Pereira,Santa,2 - 2
+235,,13/07/2025 00:00,,Equidad,Águilas Doradas,0 - 0
+236,,18/07/2025 00:00,,U. Magdalena,Llaneros,0 - 0
+237,,18/07/2025 00:00,,Deportes Tolima,Santa,0 - 1
+238,,19/07/2025 00:00,,Águilas Doradas,Junior,2 - 3
+239,,19/07/2025 00:00,,Alianza Petrolera,Pereira,1 - 0
+240,,19/07/2025 00:00,,Atlético Nacional,Equidad,3 - 1
+241,,19/07/2025 00:00,,Boyacá Chicó,Ind. Medellín,2 - 0
+242,,20/07/2025 00:00,,Envigado,Deportivo Cali,0 - 0
+243,,20/07/2025 00:00,,Fortaleza,Once Caldas,2 - 1
+244,,22/07/2025 00:00,,Alianza Petrolera,Deportes Tolima,0 - 1
+245,,22/07/2025 00:00,,Santa,Águilas Doradas,0 - 0
+246,,22/07/2025 00:00,,Pereira,Atlético Nacional,2 - 1
+247,,23/07/2025 00:00,,Llaneros,Boyacá Chicó,2 - 1
+248,,23/07/2025 00:00,,Junior,U. Magdalena,4 - 1
+249,,23/07/2025 00:00,,Equidad,Millonarios,1 - 0
+250,,24/07/2025 00:00,,Ind. Medellín,Envigado,3 - 4
+251,,24/07/2025 00:00,,Deportivo Cali,Fortaleza,1 - 1
+252,,25/07/2025 00:00,,Deportes Tolima,Pereira,1 - 0
+253,,25/07/2025 00:00,,Atlético Nacional,Santa,1 - 1
+254,,26/07/2025 00:00,,Boyacá Chicó,Deportivo Pasto,2 - 2
+255,,26/07/2025 00:00,,Once Caldas,Junior,2 - 2
+256,,26/07/2025 00:00,,América Cali,Águilas Doradas,2 - 1
+257,,27/07/2025 00:00,,Envigado,Equidad,1 - 1
+258,,27/07/2025 00:00,,U. Magdalena,Ind. Medellín,0 - 2
+259,,27/07/2025 00:00,,Fortaleza,Alianza Petrolera,2 - 2
+260,,28/07/2025 00:00,,Bucaramanga,Deportivo Cali,2 - 3
+261,,28/07/2025 00:00,,Millonarios,Llaneros,0 - 1
+262,,01/08/2025 00:00,,Equidad,U. Magdalena,0 - 1
+263,,02/08/2025 00:00,,Deportivo Cali,Llaneros,0 - 3
+264,,02/08/2025 00:00,,Junior,Boyacá Chicó,2 - 0
+265,,02/08/2025 00:00,,Deportes Tolima,Atlético Nacional,0 - 0
+266,,02/08/2025 00:00,,Santa,América Cali,2 - 1
+267,,03/08/2025 00:00,,Pereira,Once Caldas,2 - 1
+268,,03/08/2025 00:00,,Alianza Petrolera,Bucaramanga,1 - 3
+269,,03/08/2025 00:00,,Ind. Medellín,Millonarios,1 - 0
+270,,03/08/2025 00:00,,Águilas Doradas,Fortaleza,2 - 2
+271,,07/08/2025 00:00,,U. Magdalena,Deportivo Pasto,1 - 1
+272,,08/08/2025 00:00,,Atlético Nacional,Alianza Petrolera,3 - 0
+273,,08/08/2025 00:00,,Millonarios,Deportivo Cali,3 - 3
+274,,09/08/2025 00:00,,Once Caldas,Águilas Doradas,1 - 1
+275,,09/08/2025 00:00,,América Cali,Deportes Tolima,0 - 1
+276,,09/08/2025 00:00,,Bucaramanga,Santa,2 - 1
+277,,10/08/2025 00:00,,Envigado,Junior,1 - 1
+278,,10/08/2025 00:00,,Fortaleza,Pereira,0 - 0
+279,,10/08/2025 00:00,,Llaneros,Ind. Medellín,0 - 1
+280,,11/08/2025 00:00,,Boyacá Chicó,Equidad,0 - 0
+281,,13/08/2025 00:00,,Deportivo Cali,U. Magdalena,3 - 1
+282,,14/08/2025 00:00,,Pereira,América Cali,2 - 1
+283,,14/08/2025 00:00,,Deportivo Pasto,Envigado,0 - 1
+284,,15/08/2025 00:00,,Alianza Petrolera,Once Caldas,0 - 0
+285,,16/08/2025 00:00,,Equidad,Llaneros,2 - 1
+286,,16/08/2025 00:00,,Águilas Doradas,Boyacá Chicó,2 - 0
+287,,16/08/2025 00:00,,Atlético Nacional,Fortaleza,2 - 2
+288,,17/08/2025 00:00,,Deportes Tolima,Millonarios,3 - 1
+289,,18/08/2025 00:00,,Junior,Bucaramanga,2 - 1
+290,,18/08/2025 00:00,,Deportivo Pasto,Ind. Medellín,1 - 2
+291,,19/08/2025 00:00,,Santa,Envigado,1 - 0
+292,,20/08/2025 00:00,,Millonarios,U. Magdalena,1 - 2
+293,,22/08/2025 00:00,,Llaneros,Deportivo Pasto,2 - 1
+294,,23/08/2025 00:00,,Ind. Medellín,Equidad,3 - 1
+295,,23/08/2025 00:00,,Envigado,Pereira,1 - 1
+296,,23/08/2025 00:00,,Fortaleza,Santa,2 - 0
+297,,23/08/2025 00:00,,Millonarios,Junior,3 - 0
+298,,24/08/2025 00:00,,Once Caldas,Deportes Tolima,0 - 1
+299,,24/08/2025 00:00,,U. Magdalena,Alianza Petrolera,2 - 3
+300,,24/08/2025 00:00,,América Cali,Atlético Nacional,1 - 1
+301,,24/08/2025 00:00,,Bucaramanga,Águilas Doradas,4 - 0
+302,,25/08/2025 00:00,,Boyacá Chicó,Deportivo Cali,0 - 0
+303,,29/08/2025 00:00,,Junior,Llaneros,4 - 0
+304,,29/08/2025 00:00,,Águilas Doradas,Millonarios,1 - 2
+305,,30/08/2025 00:00,,Boyacá Chicó,U. Magdalena,1 - 0
+306,,30/08/2025 00:00,,Pereira,Bucaramanga,0 - 1
+307,,30/08/2025 00:00,,Deportivo Cali,Ind. Medellín,1 - 3
+308,,31/08/2025 00:00,,Atlético Nacional,Envigado,1 - 0
+309,,31/08/2025 00:00,,Alianza Petrolera,América Cali,1 - 0
+310,,31/08/2025 00:00,,Deportes Tolima,Fortaleza,1 - 1
+311,,31/08/2025 00:00,,Equidad,Deportivo Pasto,0 - 0
+312,,01/09/2025 00:00,,Santa,Once Caldas,1 - 2
+313,,05/09/2025 00:00,,Deportivo Pasto,Boyacá Chicó,2 - 0
+314,,05/09/2025 00:00,,Once Caldas,Pereira,1 - 0
+315,,06/09/2025 00:00,,Bucaramanga,Alianza Petrolera,3 - 1
+316,,06/09/2025 00:00,,Llaneros,Deportes Tolima,1 - 0
+317,,06/09/2025 00:00,,U. Magdalena,Junior,3 - 1
+318,,06/09/2025 00:00,,Millonarios,Santa,0 - 0
+319,,07/09/2025 00:00,,Envigado,Águilas Doradas,1 - 1
+320,,07/09/2025 00:00,,América Cali,Deportivo Cali,0 - 0
+321,,07/09/2025 00:00,,Ind. Medellín,Atlético Nacional,3 - 3
+322,,07/09/2025 00:00,,Fortaleza,Equidad,1 - 0
+323,,09/09/2025 00:00,,Bucaramanga,Once Caldas,0 - 0
+324,,10/09/2025 00:00,,Millonarios,Deportivo Pasto,1 - 0
+325,,12/09/2025 00:00,,Junior,Equidad,1 - 1
+326,,13/09/2025 00:00,,Fortaleza,América Cali,1 - 0
+327,,13/09/2025 00:00,,Alianza Petrolera,Millonarios,3 - 0
+328,,13/09/2025 00:00,,Once Caldas,Envigado,1 - 0
+329,,13/09/2025 00:00,,Atlético Nacional,Bucaramanga,0 - 3
+330,,14/09/2025 00:00,,Santa,U. Magdalena,2 - 0
+331,,14/09/2025 00:00,,Deportivo Cali,Deportivo Pasto,2 - 1
+332,,14/09/2025 00:00,,Pereira,Llaneros,0 - 0
+333,,14/09/2025 00:00,,Deportes Tolima,Boyacá Chicó,4 - 0
+334,,16/09/2025 00:00,,América Cali,Bucaramanga,0 - 0
+335,,19/09/2025 00:00,,Bucaramanga,Deportes Tolima,2 - 0
+336,,19/09/2025 00:00,,América Cali,Once Caldas,2 - 1
+337,,20/09/2025 00:00,,Envigado,Alianza Petrolera,0 - 0
+338,,20/09/2025 00:00,,Llaneros,Águilas Doradas,0 - 1
+339,,20/09/2025 00:00,,Deportivo Pasto,Santa,1 - 1
+340,,20/09/2025 00:00,,Equidad,Deportivo Cali,0 - 4
+341,,21/09/2025 00:00,,Millonarios,Fortaleza,3 - 2
+342,,21/09/2025 00:00,,U. Magdalena,Atlético Nacional,1 - 2
+343,,21/09/2025 00:00,,Ind. Medellín,Junior,2 - 2
+344,,21/09/2025 00:00,,Boyacá Chicó,Pereira,1 - 1
+345,,24/09/2025 00:00,,Deportivo Pasto,América Cali,0 - 2
+346,,26/09/2025 00:00,,Once Caldas,Boyacá Chicó,5 - 2
+347,,26/09/2025 00:00,,Fortaleza,Bucaramanga,2 - 1
+348,,27/09/2025 00:00,,Pereira,U. Magdalena,2 - 2
+349,,27/09/2025 00:00,,Alianza Petrolera,Llaneros,3 - 1
+350,,27/09/2025 00:00,,Deportes Tolima,Ind. Medellín,2 - 3
+351,,27/09/2025 00:00,,Atlético Nacional,Millonarios,2 - 0
+352,,28/09/2025 00:00,,América Cali,Envigado,1 - 1
+353,,28/09/2025 00:00,,Águilas Doradas,Deportivo Cali,3 - 1
+354,,28/09/2025 00:00,,Santa,Equidad,3 - 0
+355,,28/09/2025 00:00,,Junior,Deportivo Pasto,2 - 0
+356,,03/10/2025 00:00,,Deportivo Cali,Pereira,1 - 0
+357,,04/10/2025 00:00,,Envigado,Bucaramanga,1 - 2
+358,,04/10/2025 00:00,,U. Magdalena,Águilas Doradas,3 - 2
+359,,04/10/2025 00:00,,Llaneros,Fortaleza,0 - 0
+360,,05/10/2025 00:00,,Deportivo Pasto,Alianza Petrolera,3 - 3
+361,,05/10/2025 00:00,,Junior,Deportes Tolima,0 - 1
+362,,05/10/2025 00:00,,Boyacá Chicó,Atlético Nacional,1 - 1
+363,,06/10/2025 00:00,,Equidad,Once Caldas,0 - 1
+364,,07/10/2025 00:00,,Millonarios,América Cali,2 - 1
+365,,08/10/2025 00:00,,Águilas Doradas,Ind. Medellín,2 - 1
+366,,11/10/2025 00:00,,Deportes Tolima,Envigado,1 - 2
+367,,11/10/2025 00:00,,América Cali,Equidad,3 - 2
+368,,12/10/2025 00:00,,Santa,Llaneros,1 - 3
+369,,12/10/2025 00:00,,Alianza Petrolera,Junior,0 - 1
+370,,12/10/2025 00:00,,Bucaramanga,U. Magdalena,1 - 0
+371,,12/10/2025 00:00,,Águilas Doradas,Deportivo Pasto,2 - 2
+372,,13/10/2025 00:00,,Once Caldas,Ind. Medellín,1 - 5
+373,,13/10/2025 00:00,,Fortaleza,Boyacá Chicó,1 - 0
+374,,14/10/2025 00:00,,Atlético Nacional,Deportivo Cali,2 - 1
+375,,15/10/2025 00:00,,Pereira,Millonarios,3 - 2
+376,,17/10/2025 00:00,,Ind. Medellín,Fortaleza,3 - 1
+377,,17/10/2025 00:00,,U. Magdalena,Envigado,3 - 1
+378,,17/10/2025 00:00,,Boyacá Chicó,Santa,0 - 0
+379,,18/10/2025 00:00,,Deportivo Pasto,Atlético Nacional,2 - 2
+380,,18/10/2025 00:00,,Águilas Doradas,Alianza Petrolera,1 - 0
+381,,18/10/2025 00:00,,Junior,Pereira,3 - 2
+382,,18/10/2025 00:00,,Deportivo Cali,América Cali,0 - 2
+383,,19/10/2025 00:00,,Llaneros,Once Caldas,2 - 0
+384,,20/10/2025 00:00,,Equidad,Deportes Tolima,0 - 2
+385,,20/10/2025 00:00,,Ind. Medellín,Santa,1 - 1
+386,,21/10/2025 00:00,,Millonarios,Bucaramanga,1 - 1
+387,,24/10/2025 00:00,,Alianza Petrolera,Equidad,2 - 0
+388,,24/10/2025 00:00,,Fortaleza,Deportivo Pasto,2 - 0
+389,,24/10/2025 00:00,,Pereira,Águilas Doradas,1 - 5
+390,,24/10/2025 00:00,,América Cali,Junior,2 - 1
+391,,25/10/2025 00:00,,Envigado,Boyacá Chicó,0 - 2
+392,,25/10/2025 00:00,,Deportes Tolima,Deportivo Cali,2 - 1
+393,,25/10/2025 00:00,,Bucaramanga,Llaneros,2 - 0
+394,,25/10/2025 00:00,,Santa,Millonarios,0 - 1
+395,,25/10/2025 00:00,,Once Caldas,U. Magdalena,1 - 0
+396,,26/10/2025 00:00,,Atlético Nacional,Ind. Medellín,5 - 2
+397,,27/10/2025 00:00,,Deportivo Pasto,Pereira,4 - 0
+398,,28/10/2025 00:00,,Águilas Doradas,Envigado,1 - 0
+399,,28/10/2025 00:00,,Deportivo Cali,Alianza Petrolera,0 - 1
+400,,29/10/2025 00:00,,Equidad,Fortaleza,0 - 1
+401,,29/10/2025 00:00,,Ind. Medellín,Bucaramanga,3 - 0
+402,,29/10/2025 00:00,,Junior,Santa,1 - 2
+403,,29/10/2025 00:00,,Millonarios,Once Caldas,0 - 0
+404,,30/10/2025 00:00,,U. Magdalena,Deportes Tolima,0 - 2
+405,,30/10/2025 00:00,,Llaneros,Atlético Nacional,0 - 3
+406,,06/11/2025 00:00,,Boyacá Chicó,América Cali,0 - 2
+407,,07/11/2025 00:00,,Envigado,Millonarios,1 - 1
+408,,07/11/2025 00:00,,Pereira,Ind. Medellín,1 - 4
+409,,07/11/2025 00:00,,Deportes Tolima,Llaneros,3 - 1
+410,,08/11/2025 00:00,,Fortaleza,Junior,1 - 1
+411,,08/11/2025 00:00,,Atlético Nacional,Águilas Doradas,2 - 1
+412,,08/11/2025 00:00,,Bucaramanga,Equidad,2 - 1
+413,,09/11/2025 00:00,,Once Caldas,Deportivo Pasto,1 - 0
+414,,09/11/2025 00:00,,Alianza Petrolera,Boyacá Chicó,2 - 0
+415,,09/11/2025 00:00,,América Cali,U. Magdalena,3 - 0
+416,,09/11/2025 00:00,,Santa,Deportivo Cali,1 - 0
+417,,12/11/2025 00:00,,Equidad,Pereira,4 - 0
+418,,12/11/2025 00:00,,Boyacá Chicó,Millonarios,1 - 2
+419,,13/11/2025 00:00,,Llaneros,Envigado,0 - 3
+420,,13/11/2025 00:00,,Ind. Medellín,América Cali,3 - 0
+421,,13/11/2025 00:00,,Águilas Doradas,Deportes Tolima,1 - 2
+422,,13/11/2025 00:00,,U. Magdalena,Fortaleza,2 - 0
+423,,13/11/2025 00:00,,Deportivo Pasto,Bucaramanga,3 - 0
+424,,13/11/2025 00:00,,Santa,Alianza Petrolera,1 - 0
+425,,13/11/2025 00:00,,Deportivo Cali,Once Caldas,1 - 1
+426,,13/11/2025 00:00,,Junior,Atlético Nacional,2 - 1
+427,,18/11/2025 00:00,,Fortaleza,Deportes Tolima,0 - 1
+428,,19/11/2025 00:00,,Bucaramanga,Santa,1 - 0
+429,,19/11/2025 00:00,,Junior,Ind. Medellín,1 - 0
+430,,20/11/2025 00:00,,Atlético Nacional,América Cali,1 - 0
+431,,22/11/2025 00:00,,Santa,Fortaleza,3 - 0
+432,,22/11/2025 00:00,,Deportes Tolima,Bucaramanga,0 - 0
+433,,23/11/2025 00:00,,Ind. Medellín,Atlético Nacional,0 - 0
+434,,23/11/2025 00:00,,América Cali,Junior,1 - 1
+435,,25/11/2025 00:00,,Santa,Deportes Tolima,1 - 2
+436,,26/11/2025 00:00,,Bucaramanga,Fortaleza,1 - 2
+437,,26/11/2025 00:00,,Atlético Nacional,Junior,1 - 1
+438,,27/11/2025 00:00,,América Cali,Ind. Medellín,2 - 1
+439,,29/11/2025 00:00,,Deportes Tolima,Santa,1 - 0
+440,,29/11/2025 00:00,,Fortaleza,Bucaramanga,0 - 2
+441,,30/11/2025 00:00,,Junior,Atlético Nacional,2 - 1
+442,,01/12/2025 00:00,,Ind. Medellín,América Cali,1 - 1
+443,,03/12/2025 00:00,,Fortaleza,Santa,1 - 2
+444,,03/12/2025 00:00,,Bucaramanga,Deportes Tolima,0 - 0
+445,,04/12/2025 00:00,,Atlético Nacional,Ind. Medellín,2 - 1
+446,,04/12/2025 00:00,,Junior,América Cali,2 - 1
+447,,08/12/2025 00:00,,Deportes Tolima,Fortaleza,1 - 0
+448,,08/12/2025 00:00,,América Cali,Atlético Nacional,3 - 2
+449,,08/12/2025 00:00,,Ind. Medellín,Junior,2 - 1
+450,,08/12/2025 00:00,,Santa,Bucaramanga,0 - 0
+451,,12/12/2025 00:00,,Junior,Deportes Tolima,3 - 0
+452,,16/12/2025 00:00,,Deportes Tolima,Junior,0 - 1

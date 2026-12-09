@@ -1,0 +1,433 @@
+Match Number,Round Number,Date,Location,Home Team,Away Team,Result
+1,,19/01/2024 00:00,,Patriotas,Jaguares,0 - 1
+2,,19/01/2024 00:00,,Pereira,Deportivo Cali,2 - 2
+3,,20/01/2024 00:00,,Once Caldas,Boyacá Chicó,2 - 1
+4,,20/01/2024 00:00,,Deportes Tolima,Fortaleza,1 - 2
+5,,20/01/2024 00:00,,América Cali,Águilas Doradas,0 - 1
+6,,21/01/2024 00:00,,Millonarios,Ind. Medellín,5 - 0
+7,,21/01/2024 00:00,,Junior,Bucaramanga,2 - 0
+8,,21/01/2024 00:00,,Atlético Nacional,Alianza Petrolera,3 - 1
+9,,22/01/2024 00:00,,Equidad,Envigado,0 - 0
+10,,22/01/2024 00:00,,Deportivo Pasto,Santa,0 - 1
+11,,25/01/2024 00:00,,Fortaleza,Patriotas,2 - 0
+12,,25/01/2024 00:00,,Águilas Doradas,Once Caldas,1 - 0
+13,,26/01/2024 00:00,,Deportivo Pasto,Deportes Tolima,1 - 4
+14,,26/01/2024 00:00,,Alianza Petrolera,Deportivo Cali,3 - 3
+15,,27/01/2024 00:00,,Santa,Envigado,3 - 1
+16,,27/01/2024 00:00,,Jaguares,Equidad,0 - 0
+17,,27/01/2024 00:00,,Ind. Medellín,Pereira,1 - 0
+18,,28/01/2024 00:00,,Boyacá Chicó,Junior,2 - 2
+19,,28/01/2024 00:00,,América Cali,Atlético Nacional,4 - 1
+20,,28/01/2024 00:00,,Bucaramanga,Millonarios,0 - 0
+21,,30/01/2024 00:00,,Patriotas,Águilas Doradas,0 - 0
+22,,30/01/2024 00:00,,Deportivo Cali,Fortaleza,2 - 0
+23,,30/01/2024 00:00,,Equidad,Santa,1 - 0
+24,,31/01/2024 00:00,,Pereira,Deportivo Pasto,0 - 1
+25,,31/01/2024 00:00,,Millonarios,Alianza Petrolera,1 - 1
+26,,31/01/2024 00:00,,Deportes Tolima,América Cali,2 - 1
+27,,01/02/2024 00:00,,Envigado,Boyacá Chicó,2 - 0
+28,,01/02/2024 00:00,,Atlético Nacional,Once Caldas,1 - 1
+29,,01/02/2024 00:00,,Junior,Ind. Medellín,3 - 0
+30,,02/02/2024 00:00,,Jaguares,Bucaramanga,0 - 1
+31,,03/02/2024 00:00,,Deportes Tolima,Millonarios,2 - 0
+32,,03/02/2024 00:00,,América Cali,Patriotas,1 - 0
+33,,04/02/2024 00:00,,Fortaleza,Envigado,1 - 1
+34,,04/02/2024 00:00,,Águilas Doradas,Atlético Nacional,0 - 3
+35,,04/02/2024 00:00,,Alianza Petrolera,Junior,0 - 1
+36,,05/02/2024 00:00,,Boyacá Chicó,Pereira,1 - 2
+37,,05/02/2024 00:00,,Deportivo Pasto,Jaguares,1 - 1
+38,,05/02/2024 00:00,,Ind. Medellín,Deportivo Cali,1 - 0
+39,,06/02/2024 00:00,,Once Caldas,Equidad,0 - 0
+40,,06/02/2024 00:00,,Santa,Bucaramanga,0 - 1
+41,,07/02/2024 00:00,,Envigado,Alianza Petrolera,1 - 2
+42,,07/02/2024 00:00,,Millonarios,América Cali,1 - 0
+43,,08/02/2024 00:00,,Pereira,Fortaleza,2 - 0
+44,,08/02/2024 00:00,,Junior,Deportivo Pasto,2 - 0
+45,,08/02/2024 00:00,,Patriotas,Atlético Nacional,0 - 0
+46,,09/02/2024 00:00,,Jaguares,Águilas Doradas,1 - 0
+47,,09/02/2024 00:00,,Deportivo Cali,Boyacá Chicó,4 - 0
+48,,10/02/2024 00:00,,Equidad,Deportes Tolima,1 - 1
+49,,10/02/2024 00:00,,Bucaramanga,Once Caldas,1 - 1
+50,,10/02/2024 00:00,,Ind. Medellín,Santa,1 - 1
+51,,11/02/2024 00:00,,Fortaleza,Junior,2 - 0
+52,,11/02/2024 00:00,,Atlético Nacional,Millonarios,0 - 1
+53,,11/02/2024 00:00,,Alianza Petrolera,Pereira,1 - 2
+54,,12/02/2024 00:00,,Deportivo Pasto,Envigado,0 - 1
+55,,13/02/2024 00:00,,Águilas Doradas,Equidad,1 - 1
+56,,13/02/2024 00:00,,Santa,Deportivo Cali,1 - 0
+57,,14/02/2024 00:00,,Once Caldas,Patriotas,1 - 0
+58,,14/02/2024 00:00,,Boyacá Chicó,Ind. Medellín,3 - 0
+59,,15/02/2024 00:00,,Deportes Tolima,Jaguares,2 - 0
+60,,15/02/2024 00:00,,América Cali,Bucaramanga,0 - 0
+61,,16/02/2024 00:00,,Millonarios,Águilas Doradas,0 - 1
+62,,16/02/2024 00:00,,Deportivo Cali,Atlético Nacional,3 - 2
+63,,17/02/2024 00:00,,Ind. Medellín,Fortaleza,2 - 2
+64,,17/02/2024 00:00,,Pereira,Santa,1 - 0
+65,,18/02/2024 00:00,,Equidad,Patriotas,1 - 0
+66,,18/02/2024 00:00,,Envigado,América Cali,1 - 1
+67,,18/02/2024 00:00,,Jaguares,Once Caldas,3 - 0
+68,,18/02/2024 00:00,,Junior,Deportes Tolima,0 - 1
+69,,19/02/2024 00:00,,Boyacá Chicó,Alianza Petrolera,1 - 0
+70,,19/02/2024 00:00,,Bucaramanga,Deportivo Pasto,1 - 0
+71,,21/02/2024 00:00,,Santa,Junior,3 - 0
+72,,22/02/2024 00:00,,Deportes Tolima,Bucaramanga,0 - 0
+73,,22/02/2024 00:00,,América Cali,Equidad,0 - 1
+74,,22/02/2024 00:00,,Once Caldas,Pereira,1 - 2
+75,,23/02/2024 00:00,,Fortaleza,Boyacá Chicó,1 - 1
+76,,23/02/2024 00:00,,Águilas Doradas,Envigado,2 - 0
+77,,23/02/2024 00:00,,Deportivo Pasto,Deportivo Cali,0 - 1
+78,,24/02/2024 00:00,,Alianza Petrolera,Ind. Medellín,2 - 0
+79,,24/02/2024 00:00,,Patriotas,Millonarios,1 - 0
+80,,25/02/2024 00:00,,Jaguares,América Cali,1 - 1
+81,,25/02/2024 00:00,,Equidad,Atlético Nacional,2 - 0
+82,,25/02/2024 00:00,,Pereira,Junior,3 - 3
+83,,26/02/2024 00:00,,Boyacá Chicó,Santa,1 - 2
+84,,26/02/2024 00:00,,Deportivo Cali,Deportes Tolima,1 - 2
+85,,27/02/2024 00:00,,Envigado,Patriotas,1 - 0
+86,,27/02/2024 00:00,,Millonarios,Once Caldas,0 - 2
+87,,28/02/2024 00:00,,Fortaleza,Alianza Petrolera,1 - 2
+88,,29/02/2024 00:00,,Ind. Medellín,Deportivo Pasto,1 - 0
+89,,01/03/2024 00:00,,Envigado,Jaguares,2 - 2
+90,,01/03/2024 00:00,,Boyacá Chicó,Deportes Tolima,1 - 1
+91,,01/03/2024 00:00,,Deportivo Cali,Once Caldas,0 - 1
+92,,02/03/2024 00:00,,Millonarios,Equidad,1 - 2
+93,,02/03/2024 00:00,,Pereira,América Cali,2 - 0
+94,,02/03/2024 00:00,,Junior,Atlético Nacional,0 - 0
+95,,03/03/2024 00:00,,Bucaramanga,Patriotas,3 - 0
+96,,03/03/2024 00:00,,Ind. Medellín,Águilas Doradas,1 - 0
+97,,03/03/2024 00:00,,Alianza Petrolera,Santa,0 - 1
+98,,04/03/2024 00:00,,Deportivo Pasto,Fortaleza,1 - 0
+99,,08/03/2024 00:00,,Águilas Doradas,Junior,0 - 2
+100,,08/03/2024 00:00,,Equidad,Deportivo Cali,2 - 0
+101,,09/03/2024 00:00,,Deportivo Pasto,Boyacá Chicó,2 - 1
+102,,09/03/2024 00:00,,Santa,Fortaleza,2 - 0
+103,,09/03/2024 00:00,,América Cali,Alianza Petrolera,2 - 0
+104,,09/03/2024 00:00,,Deportes Tolima,Ind. Medellín,2 - 2
+105,,10/03/2024 00:00,,Once Caldas,Envigado,2 - 1
+106,,10/03/2024 00:00,,Atlético Nacional,Bucaramanga,0 - 0
+107,,10/03/2024 00:00,,Jaguares,Millonarios,2 - 1
+108,,10/03/2024 00:00,,Patriotas,Pereira,0 - 3
+109,,15/03/2024 00:00,,Alianza Petrolera,Deportivo Pasto,1 - 1
+110,,15/03/2024 00:00,,Junior,Jaguares,3 - 1
+111,,16/03/2024 00:00,,Santa,Deportes Tolima,1 - 1
+112,,16/03/2024 00:00,,Bucaramanga,Equidad,4 - 0
+113,,16/03/2024 00:00,,Boyacá Chicó,Atlético Nacional,2 - 1
+114,,16/03/2024 00:00,,Ind. Medellín,Once Caldas,1 - 2
+115,,17/03/2024 00:00,,Envigado,Millonarios,1 - 1
+116,,17/03/2024 00:00,,Deportivo Cali,Patriotas,0 - 1
+117,,17/03/2024 00:00,,Fortaleza,América Cali,0 - 0
+118,,17/03/2024 00:00,,Pereira,Águilas Doradas,2 - 1
+119,,22/03/2024 00:00,,Patriotas,Junior,1 - 0
+120,,22/03/2024 00:00,,Equidad,Ind. Medellín,1 - 2
+121,,23/03/2024 00:00,,Millonarios,Deportivo Cali,1 - 1
+122,,23/03/2024 00:00,,Deportes Tolima,Pereira,2 - 1
+123,,23/03/2024 00:00,,Jaguares,Fortaleza,0 - 1
+124,,23/03/2024 00:00,,América Cali,Boyacá Chicó,3 - 2
+125,,24/03/2024 00:00,,Bucaramanga,Envigado,3 - 1
+126,,24/03/2024 00:00,,Atlético Nacional,Deportivo Pasto,1 - 0
+127,,24/03/2024 00:00,,Águilas Doradas,Santa,1 - 1
+128,,25/03/2024 00:00,,Once Caldas,Alianza Petrolera,1 - 0
+129,,27/03/2024 00:00,,Bucaramanga,Águilas Doradas,1 - 0
+130,,27/03/2024 00:00,,Atlético Nacional,Jaguares,2 - 0
+131,,27/03/2024 00:00,,Millonarios,Santa,3 - 1
+132,,29/03/2024 00:00,,Alianza Petrolera,Deportes Tolima,0 - 2
+133,,29/03/2024 00:00,,Junior,Equidad,1 - 0
+134,,30/03/2024 00:00,,Envigado,Atlético Nacional,0 - 1
+135,,30/03/2024 00:00,,Deportivo Pasto,Once Caldas,0 - 0
+136,,30/03/2024 00:00,,Boyacá Chicó,Jaguares,1 - 0
+137,,30/03/2024 00:00,,Fortaleza,Millonarios,1 - 2
+138,,31/03/2024 00:00,,Santa,Patriotas,3 - 0
+139,,31/03/2024 00:00,,Pereira,Bucaramanga,1 - 2
+140,,31/03/2024 00:00,,Ind. Medellín,América Cali,1 - 4
+141,,31/03/2024 00:00,,Deportivo Cali,Águilas Doradas,2 - 4
+142,,05/04/2024 00:00,,Envigado,Pereira,1 - 1
+143,,05/04/2024 00:00,,Atlético Nacional,Fortaleza,1 - 2
+144,,05/04/2024 00:00,,Once Caldas,Deportes Tolima,2 - 1
+145,,06/04/2024 00:00,,Águilas Doradas,Deportivo Pasto,0 - 1
+146,,06/04/2024 00:00,,Bucaramanga,Deportivo Cali,2 - 1
+147,,06/04/2024 00:00,,América Cali,Junior,4 - 1
+148,,07/04/2024 00:00,,Patriotas,Alianza Petrolera,0 - 0
+149,,07/04/2024 00:00,,Jaguares,Ind. Medellín,2 - 2
+150,,07/04/2024 00:00,,Equidad,Boyacá Chicó,4 - 0
+151,,12/04/2024 00:00,,Deportes Tolima,Águilas Doradas,2 - 1
+152,,12/04/2024 00:00,,Deportivo Cali,América Cali,1 - 1
+153,,13/04/2024 00:00,,Fortaleza,Once Caldas,2 - 0
+154,,13/04/2024 00:00,,Santa,Atlético Nacional,0 - 0
+155,,13/04/2024 00:00,,Junior,Envigado,1 - 1
+156,,13/04/2024 00:00,,Pereira,Jaguares,0 - 0
+157,,14/04/2024 00:00,,Boyacá Chicó,Patriotas,1 - 2
+158,,14/04/2024 00:00,,Ind. Medellín,Bucaramanga,1 - 0
+159,,14/04/2024 00:00,,Deportivo Pasto,Millonarios,2 - 3
+160,,14/04/2024 00:00,,Alianza Petrolera,Equidad,0 - 3
+161,,16/04/2024 00:00,,Envigado,Deportes Tolima,0 - 2
+162,,16/04/2024 00:00,,Jaguares,Deportivo Cali,1 - 1
+163,,16/04/2024 00:00,,Once Caldas,Santa,0 - 1
+164,,17/04/2024 00:00,,Águilas Doradas,Alianza Petrolera,4 - 0
+165,,17/04/2024 00:00,,Millonarios,Junior,3 - 2
+166,,17/04/2024 00:00,,Atlético Nacional,Pereira,0 - 1
+167,,18/04/2024 00:00,,Equidad,Fortaleza,0 - 0
+168,,18/04/2024 00:00,,Patriotas,Ind. Medellín,2 - 3
+169,,18/04/2024 00:00,,América Cali,Deportivo Pasto,0 - 0
+170,,19/04/2024 00:00,,Bucaramanga,Boyacá Chicó,2 - 3
+171,,20/04/2024 00:00,,Pereira,Millonarios,1 - 2
+172,,20/04/2024 00:00,,Junior,Once Caldas,1 - 0
+173,,20/04/2024 00:00,,Alianza Petrolera,Jaguares,2 - 1
+174,,21/04/2024 00:00,,Santa,América Cali,1 - 0
+175,,21/04/2024 00:00,,Deportivo Cali,Envigado,2 - 0
+176,,21/04/2024 00:00,,Ind. Medellín,Atlético Nacional,2 - 2
+177,,21/04/2024 00:00,,Deportes Tolima,Patriotas,2 - 1
+178,,22/04/2024 00:00,,Fortaleza,Bucaramanga,0 - 2
+179,,22/04/2024 00:00,,Boyacá Chicó,Águilas Doradas,1 - 2
+180,,22/04/2024 00:00,,Deportivo Pasto,Equidad,2 - 3
+181,,27/04/2024 00:00,,Atlético Nacional,Deportes Tolima,3 - 1
+182,,28/04/2024 00:00,,Patriotas,Deportivo Pasto,0 - 3
+183,,28/04/2024 00:00,,Once Caldas,América Cali,0 - 0
+184,,28/04/2024 00:00,,Equidad,Pereira,0 - 2
+185,,28/04/2024 00:00,,Águilas Doradas,Fortaleza,1 - 1
+186,,28/04/2024 00:00,,Envigado,Ind. Medellín,0 - 1
+187,,28/04/2024 00:00,,Bucaramanga,Alianza Petrolera,1 - 0
+188,,28/04/2024 00:00,,Jaguares,Santa,1 - 0
+189,,28/04/2024 00:00,,Millonarios,Boyacá Chicó,3 - 0
+190,,28/04/2024 00:00,,Deportivo Cali,Junior,0 - 0
+191,,04/05/2024 00:00,,Pereira,Bucaramanga,1 - 0
+192,,04/05/2024 00:00,,Junior,Millonarios,2 - 1
+193,,05/05/2024 00:00,,Santa,Deportes Tolima,1 - 0
+194,,05/05/2024 00:00,,Once Caldas,Equidad,2 - 0
+195,,11/05/2024 00:00,,Bucaramanga,Junior,0 - 0
+196,,11/05/2024 00:00,,Millonarios,Pereira,1 - 0
+197,,12/05/2024 00:00,,Equidad,Santa,0 - 2
+198,,12/05/2024 00:00,,Deportes Tolima,Once Caldas,1 - 1
+199,,18/05/2024 00:00,,Equidad,Deportes Tolima,2 - 3
+200,,18/05/2024 00:00,,Once Caldas,Santa,0 - 0
+201,,19/05/2024 00:00,,Junior,Pereira,2 - 3
+202,,19/05/2024 00:00,,Millonarios,Bucaramanga,0 - 1
+203,,22/05/2024 00:00,,Bucaramanga,Millonarios,0 - 0
+204,,22/05/2024 00:00,,Pereira,Junior,0 - 0
+205,,23/05/2024 00:00,,Deportes Tolima,Equidad,3 - 0
+206,,23/05/2024 00:00,,Santa,Once Caldas,1 - 0
+207,,25/05/2024 00:00,,Pereira,Millonarios,2 - 2
+208,,25/05/2024 00:00,,Junior,Bucaramanga,1 - 0
+209,,26/05/2024 00:00,,Santa,Equidad,2 - 0
+210,,26/05/2024 00:00,,Once Caldas,Deportes Tolima,0 - 1
+211,,31/05/2024 00:00,,Equidad,Once Caldas,1 - 2
+212,,02/06/2024 00:00,,Millonarios,Junior,2 - 0
+213,,02/06/2024 00:00,,Bucaramanga,Pereira,3 - 1
+214,,02/06/2024 00:00,,Deportes Tolima,Santa,1 - 2
+215,,08/06/2024 00:00,,Bucaramanga,Santa,1 - 0
+216,,15/06/2024 00:00,,Santa,Bucaramanga,3 - 2
+217,,15/07/2024 00:00,,Boyacá Chicó,Once Caldas,0 - 1
+218,,16/07/2024 00:00,,Envigado,Equidad,2 - 1
+219,,16/07/2024 00:00,,Águilas Doradas,América Cali,1 - 2
+220,,16/07/2024 00:00,,Deportivo Cali,Pereira,0 - 2
+221,,17/07/2024 00:00,,Santa,Deportivo Pasto,2 - 1
+222,,17/07/2024 00:00,,Alianza Petrolera,Atlético Nacional,0 - 2
+223,,18/07/2024 00:00,,Bucaramanga,Junior,1 - 0
+224,,18/07/2024 00:00,,Ind. Medellín,Millonarios,1 - 1
+225,,19/07/2024 00:00,,Jaguares,Patriotas,0 - 0
+226,,19/07/2024 00:00,,Fortaleza,Deportes Tolima,1 - 1
+227,,20/07/2024 00:00,,Envigado,Santa,0 - 1
+228,,20/07/2024 00:00,,Once Caldas,Águilas Doradas,1 - 0
+229,,21/07/2024 00:00,,Millonarios,Bucaramanga,1 - 0
+230,,21/07/2024 00:00,,Atlético Nacional,América Cali,2 - 1
+231,,21/07/2024 00:00,,Junior,Boyacá Chicó,2 - 1
+232,,22/07/2024 00:00,,Deportivo Cali,Alianza Petrolera,1 - 0
+233,,22/07/2024 00:00,,Pereira,Ind. Medellín,1 - 1
+234,,23/07/2024 00:00,,Patriotas,Fortaleza,0 - 2
+235,,23/07/2024 00:00,,Equidad,Jaguares,1 - 0
+236,,23/07/2024 00:00,,Deportes Tolima,Deportivo Pasto,2 - 1
+237,,24/07/2024 00:00,,Millonarios,Atlético Nacional,1 - 2
+238,,25/07/2024 00:00,,América Cali,Envigado,4 - 0
+239,,27/07/2024 00:00,,Once Caldas,Atlético Nacional,2 - 0
+240,,27/07/2024 00:00,,Santa,Equidad,0 - 1
+241,,27/07/2024 00:00,,Ind. Medellín,Junior,0 - 0
+242,,28/07/2024 00:00,,Bucaramanga,Jaguares,0 - 0
+243,,28/07/2024 00:00,,Alianza Petrolera,Millonarios,2 - 1
+244,,29/07/2024 00:00,,Deportivo Pasto,Pereira,2 - 0
+245,,29/07/2024 00:00,,Fortaleza,Deportivo Cali,2 - 1
+246,,30/07/2024 00:00,,Águilas Doradas,Patriotas,3 - 2
+247,,30/07/2024 00:00,,Atlético Nacional,Equidad,0 - 1
+248,,31/07/2024 00:00,,Ind. Medellín,Boyacá Chicó,1 - 0
+249,,02/08/2024 00:00,,Millonarios,Deportes Tolima,1 - 0
+250,,03/08/2024 00:00,,Envigado,Fortaleza,0 - 1
+251,,03/08/2024 00:00,,Jaguares,Deportivo Pasto,0 - 0
+252,,03/08/2024 00:00,,Equidad,Once Caldas,1 - 1
+253,,04/08/2024 00:00,,Patriotas,América Cali,1 - 1
+254,,04/08/2024 00:00,,Junior,Alianza Petrolera,2 - 2
+255,,04/08/2024 00:00,,Deportivo Cali,Ind. Medellín,2 - 0
+256,,05/08/2024 00:00,,Atlético Nacional,Águilas Doradas,1 - 1
+257,,06/08/2024 00:00,,Pereira,Boyacá Chicó,1 - 0
+258,,07/08/2024 00:00,,Bucaramanga,Santa,0 - 1
+259,,10/08/2024 00:00,,Atlético Nacional,Patriotas,3 - 1
+260,,10/08/2024 00:00,,Deportes Tolima,Equidad,5 - 1
+261,,10/08/2024 00:00,,Boyacá Chicó,Deportivo Cali,1 - 0
+262,,11/08/2024 00:00,,Once Caldas,Bucaramanga,2 - 1
+263,,11/08/2024 00:00,,Alianza Petrolera,Envigado,1 - 1
+264,,12/08/2024 00:00,,Fortaleza,Pereira,1 - 0
+265,,13/08/2024 00:00,,Águilas Doradas,Jaguares,1 - 0
+266,,17/08/2024 00:00,,Junior,Fortaleza,2 - 1
+267,,17/08/2024 00:00,,Equidad,Águilas Doradas,0 - 0
+268,,18/08/2024 00:00,,Bucaramanga,América Cali,1 - 2
+269,,18/08/2024 00:00,,Boyacá Chicó,Envigado,0 - 0
+270,,19/08/2024 00:00,,Patriotas,Once Caldas,3 - 1
+271,,19/08/2024 00:00,,Jaguares,Deportes Tolima,0 - 2
+272,,20/08/2024 00:00,,Deportivo Cali,Santa,1 - 3
+273,,23/08/2024 00:00,,Deportivo Pasto,Bucaramanga,1 - 2
+274,,24/08/2024 00:00,,Patriotas,Equidad,0 - 0
+275,,24/08/2024 00:00,,Alianza Petrolera,Boyacá Chicó,4 - 0
+276,,24/08/2024 00:00,,Deportes Tolima,Junior,0 - 1
+277,,25/08/2024 00:00,,Águilas Doradas,Millonarios,2 - 1
+278,,25/08/2024 00:00,,Once Caldas,Jaguares,2 - 0
+279,,26/08/2024 00:00,,Fortaleza,Ind. Medellín,2 - 2
+280,,28/08/2024 00:00,,Deportivo Pasto,Junior,1 - 0
+281,,31/08/2024 00:00,,Jaguares,Atlético Nacional,0 - 2
+282,,31/08/2024 00:00,,Boyacá Chicó,Fortaleza,2 - 2
+283,,01/09/2024 00:00,,Bucaramanga,Deportes Tolima,0 - 2
+284,,01/09/2024 00:00,,Millonarios,Patriotas,3 - 0
+285,,01/09/2024 00:00,,Junior,Santa,1 - 1
+286,,02/09/2024 00:00,,Deportivo Cali,Deportivo Pasto,0 - 3
+287,,03/09/2024 00:00,,Pereira,Once Caldas,0 - 1
+288,,07/09/2024 00:00,,Patriotas,Envigado,2 - 0
+289,,07/09/2024 00:00,,América Cali,Jaguares,1 - 0
+290,,07/09/2024 00:00,,Deportes Tolima,Deportivo Cali,1 - 1
+291,,08/09/2024 00:00,,Once Caldas,Millonarios,1 - 1
+292,,08/09/2024 00:00,,Alianza Petrolera,Fortaleza,1 - 1
+293,,08/09/2024 00:00,,Deportivo Pasto,Ind. Medellín,1 - 0
+294,,11/09/2024 00:00,,América Cali,Deportes Tolima,1 - 0
+295,,12/09/2024 00:00,,Pereira,Alianza Petrolera,1 - 0
+296,,13/09/2024 00:00,,Patriotas,Bucaramanga,1 - 2
+297,,13/09/2024 00:00,,Jaguares,Envigado,2 - 1
+298,,14/09/2024 00:00,,Once Caldas,Deportivo Cali,4 - 1
+299,,14/09/2024 00:00,,Deportes Tolima,Boyacá Chicó,2 - 1
+300,,14/09/2024 00:00,,Fortaleza,Deportivo Pasto,0 - 0
+301,,14/09/2024 00:00,,Águilas Doradas,Ind. Medellín,1 - 1
+302,,15/09/2024 00:00,,América Cali,Pereira,1 - 0
+303,,15/09/2024 00:00,,Equidad,Millonarios,1 - 3
+304,,20/09/2024 00:00,,Pereira,Patriotas,0 - 1
+305,,21/09/2024 00:00,,Envigado,Once Caldas,0 - 1
+306,,21/09/2024 00:00,,Deportivo Cali,Equidad,1 - 1
+307,,21/09/2024 00:00,,Fortaleza,Santa,1 - 3
+308,,22/09/2024 00:00,,Ind. Medellín,Deportes Tolima,0 - 1
+309,,22/09/2024 00:00,,Boyacá Chicó,Deportivo Pasto,1 - 0
+310,,22/09/2024 00:00,,Alianza Petrolera,América Cali,0 - 1
+311,,22/09/2024 00:00,,Junior,Águilas Doradas,3 - 4
+312,,23/09/2024 00:00,,Bucaramanga,Atlético Nacional,1 - 0
+313,,25/09/2024 00:00,,Millonarios,Jaguares,0 - 0
+314,,26/09/2024 00:00,,Santa,Alianza Petrolera,2 - 0
+315,,26/09/2024 00:00,,Atlético Nacional,Junior,0 - 3
+316,,27/09/2024 00:00,,Águilas Doradas,Pereira,1 - 1
+317,,28/09/2024 00:00,,Equidad,Bucaramanga,0 - 1
+318,,28/09/2024 00:00,,Once Caldas,Ind. Medellín,0 - 2
+319,,28/09/2024 00:00,,América Cali,Fortaleza,1 - 1
+320,,28/09/2024 00:00,,Millonarios,Envigado,3 - 0
+321,,29/09/2024 00:00,,Atlético Nacional,Boyacá Chicó,6 - 2
+322,,29/09/2024 00:00,,Jaguares,Junior,1 - 1
+323,,29/09/2024 00:00,,Deportes Tolima,Santa,0 - 0
+324,,29/09/2024 00:00,,Deportivo Pasto,Alianza Petrolera,1 - 0
+325,,30/09/2024 00:00,,Patriotas,Deportivo Cali,2 - 2
+326,,03/10/2024 00:00,,Santa,Pereira,1 - 1
+327,,04/10/2024 00:00,,Deportivo Cali,Millonarios,0 - 1
+328,,05/10/2024 00:00,,Envigado,Bucaramanga,0 - 0
+329,,05/10/2024 00:00,,Boyacá Chicó,América Cali,0 - 2
+330,,05/10/2024 00:00,,Deportivo Pasto,Atlético Nacional,1 - 2
+331,,05/10/2024 00:00,,Alianza Petrolera,Once Caldas,1 - 0
+332,,06/10/2024 00:00,,Ind. Medellín,Equidad,0 - 0
+333,,06/10/2024 00:00,,Santa,Águilas Doradas,0 - 0
+334,,06/10/2024 00:00,,Junior,Patriotas,2 - 1
+335,,07/10/2024 00:00,,Fortaleza,Jaguares,3 - 1
+336,,07/10/2024 00:00,,Pereira,Deportes Tolima,1 - 0
+337,,09/10/2024 00:00,,Envigado,Deportivo Pasto,0 - 1
+338,,09/10/2024 00:00,,Atlético Nacional,Deportivo Cali,1 - 1
+339,,10/10/2024 00:00,,Ind. Medellín,Alianza Petrolera,2 - 0
+340,,10/10/2024 00:00,,Santa,Boyacá Chicó,3 - 1
+341,,11/10/2024 00:00,,América Cali,Millonarios,2 - 1
+342,,12/10/2024 00:00,,Equidad,Junior,1 - 0
+343,,12/10/2024 00:00,,Bucaramanga,Pereira,1 - 1
+344,,13/10/2024 00:00,,Águilas Doradas,Deportivo Cali,1 - 1
+345,,14/10/2024 00:00,,Patriotas,Santa,1 - 2
+346,,14/10/2024 00:00,,Once Caldas,Deportivo Pasto,2 - 1
+347,,14/10/2024 00:00,,América Cali,Ind. Medellín,1 - 0
+348,,14/10/2024 00:00,,Atlético Nacional,Envigado,2 - 1
+349,,15/10/2024 00:00,,Jaguares,Boyacá Chicó,1 - 0
+350,,16/10/2024 00:00,,Millonarios,Fortaleza,2 - 1
+351,,18/10/2024 00:00,,Santa,Ind. Medellín,1 - 1
+352,,19/10/2024 00:00,,Deportes Tolima,Alianza Petrolera,2 - 0
+353,,20/10/2024 00:00,,Equidad,América Cali,2 - 2
+354,,20/10/2024 00:00,,Junior,Pereira,3 - 1
+355,,20/10/2024 00:00,,Águilas Doradas,Bucaramanga,1 - 3
+356,,24/10/2024 00:00,,Envigado,Águilas Doradas,3 - 0
+357,,25/10/2024 00:00,,Deportes Tolima,Once Caldas,1 - 1
+358,,26/10/2024 00:00,,Alianza Petrolera,Patriotas,1 - 1
+359,,26/10/2024 00:00,,Santa,Millonarios,0 - 1
+360,,27/10/2024 00:00,,Fortaleza,Atlético Nacional,0 - 1
+361,,27/10/2024 00:00,,Deportivo Cali,Bucaramanga,1 - 0
+362,,27/10/2024 00:00,,Junior,América Cali,3 - 1
+363,,28/10/2024 00:00,,Ind. Medellín,Jaguares,4 - 1
+364,,29/10/2024 00:00,,Boyacá Chicó,Equidad,1 - 0
+365,,29/10/2024 00:00,,Deportivo Pasto,Águilas Doradas,3 - 1
+366,,29/10/2024 00:00,,Pereira,Envigado,2 - 0
+367,,01/11/2024 00:00,,Jaguares,Pereira,1 - 2
+368,,01/11/2024 00:00,,Once Caldas,Fortaleza,0 - 2
+369,,02/11/2024 00:00,,Equidad,Alianza Petrolera,3 - 2
+370,,02/11/2024 00:00,,Envigado,Junior,0 - 0
+371,,02/11/2024 00:00,,Águilas Doradas,Deportes Tolima,0 - 1
+372,,03/11/2024 00:00,,Patriotas,Boyacá Chicó,3 - 0
+373,,03/11/2024 00:00,,América Cali,Deportivo Cali,0 - 1
+374,,03/11/2024 00:00,,Millonarios,Deportivo Pasto,1 - 0
+375,,03/11/2024 00:00,,Bucaramanga,Ind. Medellín,2 - 3
+376,,04/11/2024 00:00,,Atlético Nacional,Santa,1 - 1
+377,,05/11/2024 00:00,,Fortaleza,Equidad,2 - 1
+378,,06/11/2024 00:00,,Boyacá Chicó,Bucaramanga,1 - 1
+379,,06/11/2024 00:00,,Alianza Petrolera,Águilas Doradas,3 - 0
+380,,06/11/2024 00:00,,Deportes Tolima,Envigado,3 - 0
+381,,06/11/2024 00:00,,Deportivo Cali,Jaguares,1 - 2
+382,,06/11/2024 00:00,,Ind. Medellín,Patriotas,3 - 0
+383,,07/11/2024 00:00,,Junior,Millonarios,0 - 0
+384,,07/11/2024 00:00,,Deportivo Pasto,América Cali,3 - 1
+385,,07/11/2024 00:00,,Pereira,Atlético Nacional,1 - 1
+386,,08/11/2024 00:00,,Santa,Once Caldas,2 - 1
+387,,09/11/2024 00:00,,Bucaramanga,Fortaleza,1 - 0
+388,,10/11/2024 00:00,,Patriotas,Deportes Tolima,2 - 1
+389,,10/11/2024 00:00,,Jaguares,Alianza Petrolera,0 - 0
+390,,10/11/2024 00:00,,Envigado,Deportivo Cali,1 - 0
+391,,10/11/2024 00:00,,Águilas Doradas,Boyacá Chicó,0 - 1
+392,,10/11/2024 00:00,,Millonarios,Pereira,0 - 0
+393,,11/11/2024 00:00,,Equidad,Deportivo Pasto,2 - 2
+394,,11/11/2024 00:00,,Atlético Nacional,Ind. Medellín,1 - 1
+395,,11/11/2024 00:00,,Once Caldas,Junior,0 - 0
+396,,11/11/2024 00:00,,América Cali,Santa,0 - 0
+397,,14/11/2024 00:00,,Deportes Tolima,Atlético Nacional,1 - 0
+398,,14/11/2024 00:00,,Alianza Petrolera,Bucaramanga,0 - 4
+399,,14/11/2024 00:00,,Boyacá Chicó,Millonarios,1 - 5
+400,,14/11/2024 00:00,,América Cali,Once Caldas,3 - 0
+401,,14/11/2024 00:00,,Deportivo Pasto,Patriotas,3 - 2
+402,,14/11/2024 00:00,,Fortaleza,Águilas Doradas,0 - 1
+403,,14/11/2024 00:00,,Pereira,Equidad,4 - 3
+404,,14/11/2024 00:00,,Santa,Jaguares,3 - 0
+405,,14/11/2024 00:00,,Junior,Deportivo Cali,3 - 0
+406,,14/11/2024 00:00,,Ind. Medellín,Envigado,1 - 0
+407,,20/11/2024 00:00,,Millonarios,Deportivo Pasto,2 - 1
+408,,20/11/2024 00:00,,Atlético Nacional,Santa,5 - 0
+409,,21/11/2024 00:00,,Once Caldas,Deportes Tolima,0 - 0
+410,,21/11/2024 00:00,,Junior,América Cali,1 - 0
+411,,24/11/2024 00:00,,Deportivo Pasto,Atlético Nacional,0 - 1
+412,,24/11/2024 00:00,,América Cali,Once Caldas,1 - 1
+413,,24/11/2024 00:00,,Deportes Tolima,Junior,1 - 0
+414,,26/11/2024 00:00,,Santa,Millonarios,0 - 1
+415,,27/11/2024 00:00,,Deportes Tolima,América Cali,1 - 0
+416,,27/11/2024 00:00,,Once Caldas,Junior,2 - 2
+417,,29/11/2024 00:00,,Deportivo Pasto,Santa,1 - 0
+418,,29/11/2024 00:00,,Millonarios,Atlético Nacional,2 - 1
+419,,01/12/2024 00:00,,América Cali,Deportes Tolima,4 - 2
+420,,01/12/2024 00:00,,Junior,Once Caldas,1 - 2
+421,,02/12/2024 00:00,,Santa,Deportivo Pasto,1 - 2
+422,,02/12/2024 00:00,,Atlético Nacional,Millonarios,1 - 1
+423,,04/12/2024 00:00,,Once Caldas,América Cali,3 - 0
+424,,04/12/2024 00:00,,Junior,Deportes Tolima,3 - 2
+425,,05/12/2024 00:00,,Atlético Nacional,Deportivo Pasto,2 - 1
+426,,05/12/2024 00:00,,Millonarios,Santa,1 - 1
+427,,08/12/2024 00:00,,América Cali,Junior,1 - 0
+428,,08/12/2024 00:00,,Deportes Tolima,Once Caldas,1 - 0
+429,,08/12/2024 00:00,,Deportivo Pasto,Millonarios,0 - 0
+430,,08/12/2024 00:00,,Santa,Atlético Nacional,0 - 3
+431,,18/12/2024 00:00,,Deportes Tolima,Atlético Nacional,1 - 1
+432,,22/12/2024 00:00,,Atlético Nacional,Deportes Tolima,2 - 0
