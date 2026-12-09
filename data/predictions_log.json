@@ -194,48 +194,48 @@
   {
     "id": "d518f022",
     "created_at": "2026-12-09 21:51",
-    "status": "Pending",
+    "status": "Finished",
     "league": "UEFA_Champions_League",
     "home_team": "B. Dortmund",
     "away_team": "Inter",
-    "actual_home_goals": null,
-    "actual_away_goals": null,
+    "actual_home_goals": 2,
+    "actual_away_goals": 1,
     "markets": {
       "1X2 (Match Result)": {
         "pick": "2 (Away)",
         "home_pct": 23.8,
         "draw_pct": 24.9,
         "away_pct": 51.3,
-        "won": null
+        "won": false
       },
       "BTTS (Both Teams To Score)": {
         "pick": "Yes",
         "yes_pct": 55.7,
         "no_pct": 44.3,
-        "won": null
+        "won": true
       },
       "Over/Under 1.5": {
         "pick": "Over",
         "over_pct": 77.5,
         "under_pct": 22.5,
-        "won": null
+        "won": true
       },
       "Over/Under 2.5": {
         "pick": "Over",
         "over_pct": 52.6,
         "under_pct": 47.4,
-        "won": null
+        "won": true
       },
       "Over/Under 3.5": {
         "pick": "Under",
         "over_pct": 30.4,
         "under_pct": 69.6,
-        "won": null
+        "won": true
       },
       "Exact Score (Most Likely)": {
         "pick": "1-1",
         "pct": 12.1,
-        "won": null
+        "won": false
       }
     }
   }
