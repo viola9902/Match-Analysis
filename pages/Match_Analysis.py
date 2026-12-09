@@ -39,6 +39,22 @@ with col2:
     away_options = [t for t in teams if t != home_team] or teams
     away_team = st.selectbox("Away Team", away_options, key="ma_away_team")
 
+# تهيئة مفاتيح عناصر الإدخال في session_state مرة واحدة
+defaults = {
+    "ma_in_h_sc_avg": 1.50,
+    "ma_in_h_co_avg": 1.10,
+    "ma_in_a_sc_avg": 1.40,
+    "ma_in_a_co_avg": 1.20,
+    "ma_in_h_l5_sc": "",
+    "ma_in_h_l5_co": "",
+    "ma_in_a_l5_sc": "",
+    "ma_in_a_l5_co": "",
+    "ma_in_h2h_txt": "",
+}
+for k, v in defaults.items():
+    if k not in st.session_state:
+        st.session_state[k] = v
+
 match_signature = f"{selected_league}||{home_team}||{away_team}"
 if st.session_state.get("ma_match_signature") != match_signature:
     st.session_state["ma_match_signature"] = match_signature
@@ -46,36 +62,42 @@ if st.session_state.get("ma_match_signature") != match_signature:
 
 st.divider()
 
-if st.button("جلب Last 5 و H2H و AVG"):
+# زر جلب البيانات بالإنجليزية وتحديث مفاتيح عناصر الإدخال مباشرة
+if st.button("Fetch Last 5, H2H & AVG"):
     feats = extract_match_features(df_league, home_team, away_team)
-    st.session_state["ma_h_sc_avg"] = feats["home_scored_avg"]
-    st.session_state["ma_h_co_avg"] = feats["home_conceded_avg"]
-    st.session_state["ma_a_sc_avg"] = feats["away_scored_avg"]
-    st.session_state["ma_a_co_avg"] = feats["away_conceded_avg"]
-    st.session_state["ma_h_l5_sc"] = feats["home_last5_scored"]
-    st.session_state["ma_h_l5_co"] = feats["home_last5_conceded"]
-    st.session_state["ma_a_l5_sc"] = feats["away_last5_scored"]
-    st.session_state["ma_a_l5_co"] = feats["away_last5_conceded"]
-    st.session_state["ma_h2h_txt"] = feats["h2h_text"]
-    st.success(f"تم جلب البيانات بنجاح من أصل {feats['total_matches_loaded']} مباراة محفوظة في {selected_league}.")
+    st.session_state["ma_in_h_sc_avg"] = float(feats["home_scored_avg"])
+    st.session_state["ma_in_h_co_avg"] = float(feats["home_conceded_avg"])
+    st.session_state["ma_in_a_sc_avg"] = float(feats["away_scored_avg"])
+    st.session_state["ma_in_a_co_avg"] = float(feats["away_conceded_avg"])
+    st.session_state["ma_in_h_l5_sc"] = feats["home_last5_scored"]
+    st.session_state["ma_in_h_l5_co"] = feats["home_last5_conceded"]
+    st.session_state["ma_in_a_l5_sc"] = feats["away_last5_scored"]
+    st.session_state["ma_in_a_l5_co"] = feats["away_last5_conceded"]
+    st.session_state["ma_in_h2h_txt"] = feats["h2h_text"]
+    st.success(
+        f"Fetched from {feats['total_matches_loaded']} matches | "
+        f"H2H: {feats['h2h_text'] or 'None'} | "
+        f"{home_team} L5 Scored: {feats['home_last5_scored'] or 'None'} | "
+        f"{away_team} L5 Scored: {feats['away_last5_scored'] or 'None'}"
+    )
 
 st.subheader("Season Averages (AVG)")
 c1, c2, c3, c4 = st.columns(4)
-home_scored = c1.number_input("Home Scored Avg", value=float(st.session_state.get("ma_h_sc_avg", 1.50)), min_value=0.10, max_value=6.00, step=0.05, key="ma_in_h_sc_avg")
-home_conceded = c2.number_input("Home Conceded Avg", value=float(st.session_state.get("ma_h_co_avg", 1.10)), min_value=0.10, max_value=6.00, step=0.05, key="ma_in_h_co_avg")
-away_scored = c3.number_input("Away Scored Avg", value=float(st.session_state.get("ma_a_sc_avg", 1.40)), min_value=0.10, max_value=6.00, step=0.05, key="ma_in_a_sc_avg")
-away_conceded = c4.number_input("Away Conceded Avg", value=float(st.session_state.get("ma_a_co_avg", 1.20)), min_value=0.10, max_value=6.00, step=0.05, key="ma_in_a_co_avg")
+home_scored = c1.number_input("Home Scored Avg", min_value=0.0, max_value=10.0, step=0.01, key="ma_in_h_sc_avg")
+home_conceded = c2.number_input("Home Conceded Avg", min_value=0.0, max_value=10.0, step=0.01, key="ma_in_h_co_avg")
+away_scored = c3.number_input("Away Scored Avg", min_value=0.0, max_value=10.0, step=0.01, key="ma_in_a_sc_avg")
+away_conceded = c4.number_input("Away Conceded Avg", min_value=0.0, max_value=10.0, step=0.01, key="ma_in_a_co_avg")
 
 st.subheader("Last 5 Matches (Newest Left -> Oldest Right) & H2H (Home Left - Away Right)")
 l5_c1, l5_c2 = st.columns(2)
 with l5_c1:
-    h_l5_sc = st.text_input("Home Last 5 Goals Scored", value=st.session_state.get("ma_h_l5_sc", ""), placeholder="مثال: 2, 1, 3, 0, 1", key="ma_in_h_l5_sc")
-    h_l5_co = st.text_input("Home Last 5 Goals Conceded", value=st.session_state.get("ma_h_l5_co", ""), placeholder="مثال: 1, 0, 2, 1, 1", key="ma_in_h_l5_co")
+    h_l5_sc = st.text_input("Home Last 5 Goals Scored", placeholder="e.g. 2, 1, 3, 0, 1", key="ma_in_h_l5_sc")
+    h_l5_co = st.text_input("Home Last 5 Goals Conceded", placeholder="e.g. 1, 0, 2, 1, 1", key="ma_in_h_l5_co")
 with l5_c2:
-    a_l5_sc = st.text_input("Away Last 5 Goals Scored", value=st.session_state.get("ma_a_l5_sc", ""), placeholder="مثال: 3, 2, 1, 2, 0", key="ma_in_a_l5_sc")
-    a_l5_co = st.text_input("Away Last 5 Goals Conceded", value=st.session_state.get("ma_a_l5_co", ""), placeholder="مثال: 0, 1, 1, 2, 1", key="ma_in_a_l5_co")
+    a_l5_sc = st.text_input("Away Last 5 Goals Scored", placeholder="e.g. 3, 2, 1, 2, 0", key="ma_in_a_l5_sc")
+    a_l5_co = st.text_input("Away Last 5 Goals Conceded", placeholder="e.g. 0, 1, 1, 2, 1", key="ma_in_a_l5_co")
 
-h2h_raw = st.text_input("Past H2H Scores (Home on Left - Away on Right)", value=st.session_state.get("ma_h2h_txt", ""), placeholder="مثال: 2-1, 1-1, 0-2", key="ma_in_h2h_txt")
+h2h_raw = st.text_input("Past H2H Scores (Home on Left - Away on Right)", placeholder="e.g. 2-1, 1-1, 0-2", key="ma_in_h2h_txt")
 
 with st.expander("إعدادات المحاكاة المتقدمة (Simulation Settings)", expanded=False):
     s_col1, s_col2, s_col3 = st.columns(3)
@@ -131,7 +153,7 @@ if res:
             st.write(f"- **O/U {line}:** Over `{probs['over']:.1f}%` — Under `{probs['under']:.1f}%`")
 
     st.divider()
-    if st.button("حفظ التوقع في قائمة Pending", type="secondary", key="ma_save_pending_btn"):
+    if st.button("Save Prediction to Pending", type="secondary", key="ma_save_pending_btn"):
         saved = add_prediction(
             league=selected_league,
             home_team=home_team,
