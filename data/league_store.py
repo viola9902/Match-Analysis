@@ -16,6 +16,19 @@ def _slugify(name: str) -> str:
     return cleaned or "league"
 
 
+def _direct_csv_league_map() -> dict[str, str]:
+    if not os.path.exists(STORE_DIR):
+        return {}
+    mapping = {}
+    for fname in sorted(os.listdir(STORE_DIR)):
+        fpath = os.path.join(STORE_DIR, fname)
+        if os.path.isfile(fpath) and fname.lower().endswith(".csv"):
+            stem = os.path.splitext(fname)[0]
+            display_name = re.sub(r"[_-]+", " ", stem).strip() or stem
+            mapping[display_name] = fpath
+    return mapping
+
+
 def save_league_csv(league_name: str, uploaded_files: list, season_label: str = "") -> tuple[int, str]:
     os.makedirs(STORE_DIR, exist_ok=True)
     league_dir = os.path.join(STORE_DIR, _slugify(league_name))
@@ -56,20 +69,43 @@ def list_imported_leagues() -> list[str]:
                 leagues.append(f.read().strip() or entry)
         else:
             leagues.append(entry)
+
+    direct_map = _direct_csv_league_map()
+    for disp_name in direct_map:
+        if disp_name not in leagues:
+            leagues.append(disp_name)
     return leagues
 
 
 def load_league_matches(league_name: str) -> pd.DataFrame:
     if not os.path.exists(STORE_DIR):
         return pd.DataFrame()
-    league_dir = os.path.join(STORE_DIR, _slugify(league_name))
-    if not os.path.isdir(league_dir):
-        return pd.DataFrame()
 
     frames = []
-    for fname in sorted(os.listdir(league_dir)):
-        if fname.endswith(".csv"):
-            frames.append(pd.read_csv(os.path.join(league_dir, fname)))
+    league_dir = os.path.join(STORE_DIR, _slugify(league_name))
+    if os.path.isdir(league_dir):
+        for fname in sorted(os.listdir(league_dir)):
+            if fname.lower().endswith(".csv"):
+                frames.append(pd.read_csv(os.path.join(league_dir, fname)))
+    else:
+        for entry in sorted(os.listdir(STORE_DIR)):
+            full_path = os.path.join(STORE_DIR, entry)
+            if os.path.isdir(full_path):
+                meta_path = os.path.join(full_path, "_league_name.txt")
+                stored_title = ""
+                if os.path.exists(meta_path):
+                    with open(meta_path, "r", encoding="utf-8") as f:
+                        stored_title = f.read().strip()
+                if stored_title == league_name or entry == league_name:
+                    for fname in sorted(os.listdir(full_path)):
+                        if fname.lower().endswith(".csv"):
+                            frames.append(pd.read_csv(os.path.join(full_path, fname)))
+                    break
+
+        if not frames:
+            direct_map = _direct_csv_league_map()
+            if league_name in direct_map:
+                frames.append(pd.read_csv(direct_map[league_name]))
 
     if not frames:
         return pd.DataFrame()

@@ -1,7 +1,9 @@
+import base64
 from datetime import datetime
 import json
 import os
 import uuid
+import requests
 
 LOG_PATH = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data", "predictions_log.json")
 
@@ -15,20 +17,100 @@ MARKETS = [
 ]
 
 
-def _load_all() -> list[dict]:
+def _get_github_config() -> dict | None:
+    try:
+        import streamlit as st
+        gh = st.secrets.get("github")
+        if gh and gh.get("token") and gh.get("repo"):
+            return {
+                "token": str(gh["token"]).strip(),
+                "repo": str(gh["repo"]).strip(),
+                "branch": str(gh.get("branch", "main")).strip(),
+                "log_path": str(gh.get("log_path", "data/predictions_log.json")).strip().lstrip("/"),
+            }
+    except Exception:
+        pass
+    return None
+
+
+def _load_from_github(cfg: dict) -> list[dict] | None:
+    url = f"https://api.github.com/repos/{cfg['repo']}/contents/{cfg['log_path']}"
+    headers = {
+        "Authorization": f"Bearer {cfg['token']}",
+        "Accept": "application/vnd.github+json",
+    }
+    resp = requests.get(url, headers=headers, params={"ref": cfg["branch"]}, timeout=10)
+    if resp.status_code == 404:
+        return []
+    if resp.status_code != 200:
+        return None
+    content_b64 = resp.json().get("content", "")
+    if not content_b64:
+        return []
+    decoded = base64.b64decode(content_b64).decode("utf-8")
+    try:
+        data = json.loads(decoded)
+        return data if isinstance(data, list) else []
+    except json.JSONDecodeError:
+        return []
+
+
+def _save_to_github(cfg: dict, records: list[dict]) -> bool:
+    url = f"https://api.github.com/repos/{cfg['repo']}/contents/{cfg['log_path']}"
+    headers = {
+        "Authorization": f"Bearer {cfg['token']}",
+        "Accept": "application/vnd.github+json",
+    }
+    sha = None
+    get_resp = requests.get(url, headers=headers, params={"ref": cfg["branch"]}, timeout=10)
+    if get_resp.status_code == 200:
+        sha = get_resp.json().get("sha")
+
+    raw_json = json.dumps(records, ensure_ascii=False, indent=2).encode("utf-8")
+    payload = {
+        "message": f"Update predictions log ({datetime.now().strftime('%Y-%m-%d %H:%M')})",
+        "content": base64.b64encode(raw_json).decode("ascii"),
+        "branch": cfg["branch"],
+    }
+    if sha:
+        payload["sha"] = sha
+
+    put_resp = requests.put(url, headers=headers, json=payload, timeout=10)
+    return put_resp.status_code in (200, 201)
+
+
+def _load_local() -> list[dict]:
     if not os.path.exists(LOG_PATH):
         return []
     with open(LOG_PATH, "r", encoding="utf-8") as f:
         try:
-            return json.load(f)
+            data = json.load(f)
+            return data if isinstance(data, list) else []
         except json.JSONDecodeError:
             return []
 
 
-def _save_all(records: list[dict]) -> None:
+def _save_local(records: list[dict]) -> None:
     os.makedirs(os.path.dirname(LOG_PATH), exist_ok=True)
     with open(LOG_PATH, "w", encoding="utf-8") as f:
         json.dump(records, f, ensure_ascii=False, indent=2)
+
+
+def _load_all() -> list[dict]:
+    cfg = _get_github_config()
+    if cfg:
+        gh_records = _load_from_github(cfg)
+        if gh_records is not None:
+            _save_local(gh_records)
+            return gh_records
+    return _load_local()
+
+
+def _save_all(records: list[dict]) -> None:
+    _save_local(records)
+    cfg = _get_github_config()
+    if cfg:
+        _save_to_github(cfg, records)
 
 
 def add_prediction(league: str, home_team: str, away_team: str, sim_res: dict) -> dict:
