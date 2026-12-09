@@ -1,5 +1,53 @@
 [
   {
+    "id": "99661f2d",
+    "created_at": "2026-12-09 21:52",
+    "status": "Pending",
+    "league": "UEFA_Champions_League",
+    "home_team": "Liverpool",
+    "away_team": "Porto",
+    "actual_home_goals": null,
+    "actual_away_goals": null,
+    "markets": {
+      "1X2 (Match Result)": {
+        "pick": "1 (Home)",
+        "home_pct": 51.0,
+        "draw_pct": 17.7,
+        "away_pct": 31.3,
+        "won": null
+      },
+      "BTTS (Both Teams To Score)": {
+        "pick": "Yes",
+        "yes_pct": 77.6,
+        "no_pct": 22.4,
+        "won": null
+      },
+      "Over/Under 1.5": {
+        "pick": "Over",
+        "over_pct": 92.9,
+        "under_pct": 7.1,
+        "won": null
+      },
+      "Over/Under 2.5": {
+        "pick": "Over",
+        "over_pct": 82.7,
+        "under_pct": 17.3,
+        "won": null
+      },
+      "Over/Under 3.5": {
+        "pick": "Over",
+        "over_pct": 65.1,
+        "under_pct": 34.9,
+        "won": null
+      },
+      "Exact Score (Most Likely)": {
+        "pick": "2-1",
+        "pct": 8.1,
+        "won": null
+      }
+    }
+  },
+  {
     "id": "d518f022",
     "created_at": "2026-12-09 21:51",
     "status": "Pending",
