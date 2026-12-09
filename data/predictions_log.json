@@ -1,5 +1,53 @@
 [
   {
+    "id": "667d91d5",
+    "created_at": "2026-12-09 23:52",
+    "status": "Pending",
+    "league": "UEFA_Europa_League",
+    "home_team": "Leverkusen",
+    "away_team": "Besiktas",
+    "actual_home_goals": null,
+    "actual_away_goals": null,
+    "markets": {
+      "1X2 (Match Result)": {
+        "pick": "1 (Home)",
+        "home_pct": 40.5,
+        "draw_pct": 20.9,
+        "away_pct": 38.6,
+        "won": null
+      },
+      "BTTS (Both Teams To Score)": {
+        "pick": "Yes",
+        "yes_pct": 72.1,
+        "no_pct": 27.9,
+        "won": null
+      },
+      "Over/Under 1.5": {
+        "pick": "Over",
+        "over_pct": 89.3,
+        "under_pct": 10.7,
+        "won": null
+      },
+      "Over/Under 2.5": {
+        "pick": "Over",
+        "over_pct": 72.7,
+        "under_pct": 27.3,
+        "won": null
+      },
+      "Over/Under 3.5": {
+        "pick": "Over",
+        "over_pct": 52.5,
+        "under_pct": 47.5,
+        "won": null
+      },
+      "Exact Score (Most Likely)": {
+        "pick": "1-1",
+        "pct": 8.0,
+        "won": null
+      }
+    }
+  },
+  {
     "id": "302cd946",
     "created_at": "2026-12-09 23:51",
     "status": "Pending",
